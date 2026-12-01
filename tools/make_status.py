@@ -162,10 +162,10 @@ def photo_ring(img, cx, cy, r):
             'size': round(2 * r / W, 4), 'shape': 'circle'}
 
 
-def lines_block(img, lines, f, cy, lh, fill=CREAM, stroke=2):
+def lines_block(img, lines, f, cy, lh, fill=CREAM, stroke=2, cx=W // 2):
     y = cy - (len(lines) - 1) * lh / 2
     for ln in lines:
-        text(img, (W // 2, int(y)), ln, f, fill=fill, stroke=stroke)
+        text(img, (cx, int(y)), ln, f, fill=fill, stroke=stroke)
         y += lh
 
 
@@ -215,7 +215,7 @@ def wish(d):
         h = len(lines) * 96 + 120
         panel(img, (90, 820 - h // 2, W - 90, 820 + h // 2))
         lines_block(img, lines, f2, 820, 96)
-    slot = photo_ring(img, W // 2, 1545, 165)
+    slot = photo_ring(img, d.get('ring_x', W // 2), 1545, 165)
     ribbon(img, 1812, d['mantra'], fit('tiro', d['mantra'], W - 300, 62))
     return img, slot
 
@@ -227,26 +227,30 @@ def shloka(d):
     shade(img, 1450, H, 0, 140)
     f = fit('tiro', d['title'], W - 200, 118)
     text(img, (W // 2, 150), d['title'], f, stroke=4)
-    top = deity(img, d['deity'], d.get('cx', W // 2), 900,
-                d.get('dw', 640), d.get('dh', 640))
-    fl = fit_all('tiro', d['lines'], W - 200, 58)
+    # 'side': keep the left of the background clear (e.g. the shivling on
+    # the Kailash background) by putting everything on the right.
+    x0, x1 = (380, W - 30) if d.get('side') == 'right' else (70, W - 70)
+    mid = (x0 + x1) // 2
+    deity(img, d['deity'], d.get('cx', mid), 900,
+          d.get('dw', min(640, x1 - x0)), d.get('dh', 640))
+    tw = x1 - x0 - 70
+    fl = fit_all('tiro', d['lines'], tw, 58)
     lines = []
     for part in d['lines']:
-        lines += wrap(part, fl, W - 200)
-    lh = 86
+        lines += wrap(part, fl, tw)
+    lh = int(fl.size * 1.48)
     block = len(lines) * lh
     extra = 70 if d.get('source') else 0
     y0 = 935
-    panel(img, (70, y0, W - 70, y0 + block + 90 + extra))
-    lines_block(img, lines, fl, y0 + 45 + block / 2 - lh / 2 + lh / 2 - 6, lh,
-                fill=CREAM)
+    panel(img, (x0, y0, x1, y0 + block + 90 + extra))
+    lines_block(img, lines, fl, y0 + 39 + block / 2, lh, fill=CREAM, cx=mid)
     if d.get('source'):
-        text(img, (W // 2, y0 + 45 + block + 34), d['source'],
+        text(img, (mid, y0 + 45 + block + 34), d['source'],
              font('mukta', 40), fill=GOLD, stroke=0, shadow=False)
     bottom = y0 + block + 90 + extra
     cy = max(bottom + 60 + 150, 1590)
     cy = min(cy, 1700)
-    slot = photo_ring(img, W // 2, cy, 150)
+    slot = photo_ring(img, d.get('ring_x', mid), cy, 150)
     return img, slot
 
 
@@ -290,6 +294,10 @@ TEMPLATES = {'wish': wish, 'shloka': shloka, 'gita': gita}
 # ---------------------------------------------------------------- content
 # weekday: Monday = 1 ... Sunday = 7, like Dart's DateTime.weekday.
 
+# The Kailash background has a trishul and shivling on the left: keep Shiv ji
+# and the photo ring on the right so they don't cover them.
+KAILASH = dict(cx=790, dw=540, dh=620, ring_x=800)
+
 CHALISA_1 = ['संकट कटै मिटै सब पीरा।', 'जो सुमिरै हनुमत बलबीरा॥']
 CHALISA_2 = ['जय हनुमान ज्ञान गुन सागर।', 'जय कपीस तिहुँ लोक उजागर॥']
 
@@ -297,9 +305,9 @@ DAYS = [
     ('somvar', 'Monday', 'सोमवार', 1, [
         dict(t='wish', bg='kailash_shivling', deity='shiva_ji.webp',
              title='शुभ सोमवार', sub='भोलेनाथ की कृपा आप पर सदा बनी रहे',
-             mantra='ॐ नमः शिवाय', cx=470, dw=760),
+             mantra='ॐ नमः शिवाय', **KAILASH),
         dict(t='shloka', bg='kailash_shivling', deity='shiva_ji.webp',
-             title='हर हर महादेव', cx=460,
+             title='हर हर महादेव', side='right', dh=560, cx=790, ring_x=800,
              lines=['ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्।',
                     'उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात्॥'],
              source='महामृत्युंजय मंत्र'),
@@ -424,7 +432,7 @@ NIGHT = [
          mantra='राधे राधे', cx=600, dh=900),
     dict(t='wish', bg='kailash_shivling', deity='shiva_ji.webp',
          title='शुभ रात्रि', sub='महादेव आपकी रक्षा करें',
-         mantra='ॐ नमः शिवाय', cx=470, dw=760),
+         mantra='ॐ नमः शिवाय', **KAILASH),
 ]
 
 SUB = 'की हार्दिक शुभकामनाएँ'
@@ -445,8 +453,8 @@ FESTIVALS = [
     ('mahashivratri', 'Maha Shivratri', 'महाशिवरात्रि',
      ['Maha Shivaratri', 'Mahashivratri', 'महाशिवरात्रि', 'महा शिवरात्रि'],
      [dict(t='wish', bg='kailash_shivling', deity='shiva_ji.webp',
-           title='महाशिवरात्रि', sub=SUB, mantra='हर हर महादेव', cx=470,
-           dw=760)]),
+           title='महाशिवरात्रि', sub=SUB, mantra='हर हर महादेव',
+           **KAILASH)]),
     ('holi', 'Holi', 'होली', ['Holi', 'होली', 'Holika Dahan', 'होलिका दहन'],
      [dict(t='wish', bg='diya_rangoli_2', deity='radha_krishna_ji.webp',
            title='हैप्पी होली', sub='रंगों के त्योहार की शुभकामनाएँ',
