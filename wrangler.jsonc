@@ -1,0 +1,8 @@
+// Cloudflare (Workers static assets): serves this repo's files as-is at
+// https://sanatan-frames.<account>.workers.dev, free and with no
+// bandwidth limit. Every push to main redeploys it. No code runs.
+{
+  "name": "sanatan-frames",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "." }
+}
