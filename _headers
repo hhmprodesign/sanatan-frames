@@ -7,3 +7,7 @@
 # Status images don't change once published.
 /status/*
   Cache-Control: public, max-age=86400
+
+# Aarti texts and thoughts: phones re-check every 10 minutes.
+/content/*
+  Cache-Control: public, max-age=600
