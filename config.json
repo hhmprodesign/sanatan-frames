@@ -1,0 +1,11 @@
+{
+  "about": "Settings for the Mantras app (1.2.0 and newer). minAppVersion: phones on an older version must update before using the app (example \"1.2.0\"; leave \"\" for none; only set it after that version is live on Play). announcement: a message at the top of home, or null for none. Example: {\"id\": \"navratri-2027\", \"hi\": \"नवरात्रि के नए स्टेटस आ गए हैं\", \"en\": \"New Navratri statuses are here\", \"until\": \"2027-04-15\"}. Use a new id for each message; people who close it won't see that id again. home: set a section to false to hide it.",
+  "minAppVersion": "",
+  "announcement": null,
+  "home": {
+    "status": true,
+    "jaap": true,
+    "jyotish": true,
+    "aarti": true
+  }
+}
