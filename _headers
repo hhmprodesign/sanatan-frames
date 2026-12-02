@@ -1,0 +1,9 @@
+# Lists change often: phones re-check them every 10 minutes.
+/*.json
+  Cache-Control: public, max-age=600
+/calendar/*
+  Cache-Control: public, max-age=3600
+
+# Status images don't change once published.
+/status/*
+  Cache-Control: public, max-age=86400
