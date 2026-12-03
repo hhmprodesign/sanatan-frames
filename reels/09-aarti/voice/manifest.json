@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in a soft, sweet and devotional tone at a slow, gentle pace. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "हनुमान चालीसा और सभी आरतियाँ, नए सुंदर चित्रों के साथ।",
+   "hash": "0e5d0ec25e8a",
+   "sec": 4.57
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "अक्षर छोटे लगते हैं? अब उन्हें बड़ा कीजिए।",
+   "hash": "1a8cf301b8dd",
+   "sec": 3.26
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "हिंदी या इंग्लिश, जैसे चाहें वैसे पढ़िए।",
+   "hash": "7e39c8cf7704",
+   "sec": 3.26
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "और पढ़ते समय स्क्रीन बंद नहीं होगी।",
+   "hash": "455652f77a6a",
+   "sec": 2.84
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मंत्राज़ ऐप आज ही गूगल प्ले स्टोर से डाउनलोड कीजिए।",
+   "hash": "85a378fe1120",
+   "sec": 4.4
+  }
+ ]
+}

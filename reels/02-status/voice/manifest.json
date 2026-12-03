@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in a soft, sweet and devotional tone at a slow, gentle pace. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "रोज़ सुबह व्हाट्सऐप पर भक्ति स्टेटस लगाते हैं?",
+   "hash": "cac07d5a268e",
+   "sec": 3.62
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "अब उसमें अपनी फ़ोटो भी लगाइए। फ़ोटो चुनिए और गोले में सेट कीजिए।",
+   "hash": "4e01103b0ef3",
+   "sec": 5.09
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "और एक बटन से शेयर कीजिए।",
+   "hash": "4df052fe1a2e",
+   "sec": 2.45
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "हर दिन और हर त्योहार के लिए नए स्टेटस।",
+   "hash": "3937fb61620c",
+   "sec": 3.58
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मंत्राज़ ऐप आज ही गूगल प्ले स्टोर से डाउनलोड कीजिए।",
+   "hash": "85a378fe1120",
+   "sec": 4.4
+  }
+ ]
+}

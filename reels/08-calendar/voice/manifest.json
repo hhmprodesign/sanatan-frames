@@ -1,0 +1,36 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in a soft, sweet and devotional tone at a slow, gentle pace. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "एकादशी कब है? पूर्णिमा कब है?",
+   "hash": "a5c19f5c1263",
+   "sec": 2.94
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "मंत्राज़ में हिंदू कैलेंडर, आज की तिथि और सारे व्रत-त्योहार।",
+   "hash": "aaf6a02dcb39",
+   "sec": 4.4
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "त्योहार से एक दिन पहले ऐप आपको याद भी दिलाएगा।",
+   "hash": "b8ffd072ae01",
+   "sec": 3.88
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "मंत्राज़ ऐप आज ही गूगल प्ले स्टोर से डाउनलोड कीजिए।",
+   "hash": "85a378fe1120",
+   "sec": 4.4
+  }
+ ]
+}
