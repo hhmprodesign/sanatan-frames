@@ -1,7 +1,7 @@
-# Approved script (3 Dec 2026). One voice clip per line; the last line is the common ending.
+# Approved script (3 Dec 2026; hook A added the same day). One voice clip per line; the last line is the common ending.
 PARLER = [
+    "अपनी फ़ोटो वाला भक्ति स्टेटस, एक टैप में!",
     "मंत्राज़ ऐप का नया अपडेट आ गया है।",
-    "अपनी फ़ोटो वाला भक्ति स्टेटस,",
     "नाम जाप की माला,",
     "आज का राशिफल,",
     "कुंडली और गुण मिलान,",
