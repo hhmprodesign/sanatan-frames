@@ -1,0 +1,22 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in a warm, clear and confident tone at a moderate pace. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "रोज़ सुबह व्हाट्सऐप पर भक्ति स्टेटस लगाते हैं? अब उसमें अपनी फ़ोटो भी लगाइए।",
+   "hash": "a93994c12e8a",
+   "sec": 5.62
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "मंत्राज़ ऐप आज ही गूगल प्ले स्टोर से डाउनलोड कीजिए।",
+   "hash": "ac61e71830a1",
+   "sec": 3.78
+  }
+ ]
+}
