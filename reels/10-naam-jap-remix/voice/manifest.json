@@ -1,0 +1,29 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in a soft, sweet and devotional tone at a slow, gentle pace. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "रोज़ एक सौ आठ नाम जप, बिना गिनती भूले।",
+   "hash": "b9c26e56dad5",
+   "sec": 3.96
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "मंत्राज़ ऐप में जाप काउंटर और रोज़ की याद।",
+   "hash": "b23f45a1df78",
+   "sec": 3.48
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "मंत्राज़ ऐप आज ही गूगल प्ले स्टोर से डाउनलोड कीजिए।",
+   "hash": "85a378fe1120",
+   "sec": 4.4
+  }
+ ]
+}
