@@ -22,8 +22,15 @@ ONLY = set(sys.argv[3:])
 BASE_URL = 'https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/'
 
 W, H = 1080, 1920
-FONTS = os.path.join(REPO, 'fonts')
-IMAGES = os.path.join(REPO, 'assets/images')
+# Fonts and deity images: copies in tools/assets (so the daily job needs
+# only this repo), else the mantras app repo.
+ASSETS = os.path.join(HERE, 'assets')
+if os.path.isdir(os.path.join(ASSETS, 'fonts')):
+    FONTS = os.path.join(ASSETS, 'fonts')
+    IMAGES = os.path.join(ASSETS, 'deities')
+else:
+    FONTS = os.path.join(REPO, 'fonts')
+    IMAGES = os.path.join(REPO, 'assets/images')
 BACKGROUNDS = os.path.join(HERE, 'backgrounds')
 
 GOLD = (246, 200, 107)
@@ -208,13 +215,19 @@ def wish(d):
     if d.get('deity'):
         deity(img, d['deity'], cx, 1330, d.get('dw', 820), d.get('dh', 900))
     elif d.get('panel'):
-        f2 = font('tiro', 64)
-        lines = []
-        for part in d['panel']:
-            lines += wrap(part, f2, W - 260)
-        h = len(lines) * 96 + 120
+        size = d.get('panel_size', 64)
+        while True:
+            f2 = font('tiro', size)
+            lines = []
+            for part in d['panel']:
+                lines += wrap(part, f2, W - 260)
+            if len(lines) <= 5 or size <= 56:
+                break
+            size -= 4
+        lh = int(size * 1.5)
+        h = len(lines) * lh + 120
         panel(img, (90, 820 - h // 2, W - 90, 820 + h // 2))
-        lines_block(img, lines, f2, 820, 96)
+        lines_block(img, lines, f2, 820, lh)
     slot = photo_ring(img, d.get('ring_x', W // 2), 1545, 165)
     ribbon(img, 1812, d['mantra'], fit('tiro', d['mantra'], W - 300, 62))
     return img, slot
@@ -259,7 +272,8 @@ def gita(d):
     img = background(d['bg'])
     shade(img, 0, 1150, 120, 40)
     shade(img, 1150, H, 40, 150)
-    text(img, (W // 2, 150), 'श्रीमद्भगवद्गीता', font('tiro', 92), stroke=4)
+    text(img, (W // 2, 150), d.get('head', 'श्रीमद्भगवद्गीता'),
+         font('tiro', 92), stroke=4)
     divider(img, 240)
     fl = fit_all('tiro', d['shloka'], W - 200, 60)
     sl = []
@@ -267,6 +281,9 @@ def gita(d):
         sl += wrap(part, fl, W - 200)
     fm = font('mukta', 46)
     ml = wrap(d['meaning'], fm, W - 250)
+    while len(ml) > 4 and fm.size > 36:
+        fm = font('mukta', fm.size - 2)
+        ml = wrap(d['meaning'], fm, W - 250)
     lh, mh = 92, 68
     h = len(sl) * lh + 60 + len(ml) * mh + 150
     y0 = 300
@@ -284,7 +301,7 @@ def gita(d):
          stroke=0, shadow=False)
     cy = max(y0 + h + 230, 1440)
     slot = photo_ring(img, W // 2, cy, 165)
-    text(img, (W // 2, min(cy + 285, 1840)), 'जय श्री कृष्ण',
+    text(img, (W // 2, min(cy + 285, 1840)), d.get('foot', 'जय श्री कृष्ण'),
          font('tiro', 64), stroke=3)
     return img, slot
 
