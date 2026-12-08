@@ -1,0 +1,47 @@
+# Keeps the daily rashifal files about 13 months ahead and removes ones
+# older than 30 days. Runs on the 1st of each month (and by hand). It only
+# touches rashifal/, so it can't affect the status job or anything else.
+name: Rashifal files
+
+on:
+  schedule:
+    - cron: '30 1 1 * *'   # 1st of the month, 7:00 AM IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sanatan-frames-main-push
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install skyfield skyfield-data ephem
+      - name: Write the next 400 days, drop days older than 30
+        run: |
+          start=$(TZ=Asia/Kolkata date +%F)
+          end=$(TZ=Asia/Kolkata date -d '+400 days' +%F)
+          python3 tools/rashifal/generate.py "$start" "$end"
+          cutoff=$(TZ=Asia/Kolkata date -d '-30 days' +%F)
+          for f in rashifal/*.json; do
+            d=$(basename "$f" .json)
+            [[ "$d" < "$cutoff" ]] && git rm -q "$f"
+          done
+          true
+      - name: Commit if anything changed
+        run: |
+          git add rashifal
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git config user.name "rashifal-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update daily rashifal files"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 10; done
+          exit 1

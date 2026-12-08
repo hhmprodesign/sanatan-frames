@@ -11,3 +11,7 @@
 # Aarti texts and thoughts: phones re-check every 10 minutes.
 /content/*
   Cache-Control: public, max-age=600
+
+# Daily rashifal: one file per day, fixed once published.
+/rashifal/*
+  Cache-Control: public, max-age=3600
