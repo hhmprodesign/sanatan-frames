@@ -21,14 +21,21 @@ app downloads today's file (and the next two) from Cloudflare.
    panchang sites are used only to check facts (Moon rashi, nakshatra,
    change times, planet ingress dates), never for text.
 
-## Yearly job (each December, with the next calendar file)
+## Upkeep
+
+`.github/workflows/rashifal.yml` runs on the 1st of every month: it writes
+the next 400 days and removes days older than 30, then commits. Nothing
+runs daily, because the sky can be computed ahead. Festival lines need
+`calendar/<year>.json`, so add each new year's calendar as before; the
+next monthly run fills them in.
+
+By hand:
 
     pip install skyfield skyfield-data ephem
     python3 tools/rashifal/generate.py 2028-01-01 2028-12-31
 
-Then spot-check two or three dates on a public panchang site (Moon rashi
-and the time it changes) and push. No scheduler is needed: the sky can be
-computed ahead, so nothing runs daily.
+Once a year, spot-check two or three dates on a public panchang site (Moon
+rashi and the time it changes).
 
 ## Safety in the app
 
