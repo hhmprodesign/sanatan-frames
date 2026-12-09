@@ -21,6 +21,8 @@ SPEAKERS = {
     "parvati": "Rani speaks in a warm, clear and confident tone at a moderate pace. The recording is very clear and close-up, with no background noise.",
     # Softer devotional variants for Mantras (new, 3 Dec 2026; same model speakers, gentler description).
     "rudra_bhakti": "Aman speaks in a soft, warm and devotional tone at a slow, gentle pace, like a calm temple narrator. The recording is very clear and close-up, with no background noise.",
+    # Same voice as parvati_bhakti but excited, for the mulank series (9 Dec 2026).
+    "parvati_josh": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
     "parvati_bhakti": "Rani speaks in a soft, sweet and devotional tone at a slow, gentle pace. The recording is very clear and close-up, with no background noise.",
 }
 
