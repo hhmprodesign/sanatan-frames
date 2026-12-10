@@ -1,0 +1,64 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "पाँच, चौदह या तेईस डेट को जन्म हुआ है? तो तुम्हें एक जगह टिकना पसंद ही नहीं!",
+   "hash": "e8976bf9d29c",
+   "sec": 7.07
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "मूलांक पाँच, रूलिंग प्लैनेट बुध। दिमाग़ तेज़, और बातों में तुमसे कोई जीत नहीं सकता।",
+   "hash": "dcf9b4d08e88",
+   "sec": 5.84
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "घूमना और हर दिन कुछ नया करना, यही तुम्हें पसंद है।",
+   "hash": "d135a5faea9d",
+   "sec": 3.76
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "एक साथ दस काम, और सब हो भी जाते हैं।",
+   "hash": "370bf0bb5071",
+   "sec": 2.73
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "बस एक कमी, बहुत जल्दी बोर हो जाते हो।",
+   "hash": "03f29d4b7b79",
+   "sec": 2.71
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "सबसे पक्की दोस्ती मूलांक एक और छह से।",
+   "hash": "92dc15b0ca61",
+   "sec": 3.03
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "उस दोस्त को भेजो जो बिल्कुल ऐसा है।",
+   "hash": "26d5db07afdd",
+   "sec": 2.5
+  },
+  {
+   "i": 8,
+   "file": "08.wav",
+   "text": "रोज़ का राशिफल और न्यूमरोलॉजी, पढ़ो मंत्राज़ ऐप में।",
+   "hash": "e13f422dc0f0",
+   "sec": 4.27
+  }
+ ]
+}
