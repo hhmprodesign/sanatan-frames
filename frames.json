@@ -238,61 +238,89 @@
       ]
     },
     {
+      "id": "pradosh",
+      "titleEnglish": "Soma Pradosh Vrat",
+      "titleHindi": "सोम प्रदोष व्रत",
+      "festivals": [
+        "Soma Pradosh Vrat",
+        "सोम प्रदोष व्रत"
+      ],
+      "frames": [
+        {
+          "id": "pradosh_f7c4521a",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/pradosh/pradosh_f7c4521a.jpg",
+          "tags": [
+            "soma pradosh vrat",
+            "सोम प्रदोष व्रत",
+            "सोम प्रदोष व्रत",
+            "ॐ नमः शिवाय",
+            "भोलेनाथ की कृपा सदा बनी रहे"
+          ],
+          "photo": {
+            "x": 0.7407,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "pradosh_71166563",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/pradosh/pradosh_71166563.jpg",
+          "tags": [
+            "soma pradosh vrat",
+            "सोम प्रदोष व्रत",
+            "सोम प्रदोष व्रत",
+            "ॐ नमः शिवाय",
+            "भोलेनाथ की कृपा सदा बनी रहे"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "pradosh_00e046d4",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/pradosh/pradosh_00e046d4.jpg",
+          "tags": [
+            "soma pradosh vrat",
+            "सोम प्रदोष व्रत",
+            "Soma Pradosh Vrat",
+            "Om Namah Shivaya",
+            "May Bholenath bless you always"
+          ],
+          "photo": {
+            "x": 0.7407,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "pradosh_db7e1c2f",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/pradosh/pradosh_db7e1c2f.jpg",
+          "tags": [
+            "soma pradosh vrat",
+            "सोम प्रदोष व्रत",
+            "Soma Pradosh Vrat",
+            "Om Namah Shivaya",
+            "May Bholenath bless you always"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        }
+      ]
+    },
+    {
       "id": "suprabhat",
       "titleEnglish": "Good Morning",
       "titleHindi": "सुप्रभात",
       "frames": [
-        {
-          "id": "suprabhat_7a8de981",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_7a8de981.jpg",
-          "tags": [
-            "good morning",
-            "सुप्रभात",
-            "सुप्रभात",
-            "ॐ नमः शिवाय",
-            "आपका दिन मंगलमय हो"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suprabhat_dab9492c",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_dab9492c.jpg",
-          "tags": [
-            "good morning",
-            "सुप्रभात",
-            "Good Morning",
-            "Om Namo Narayanaya",
-            "Have a blessed day"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suprabhat_e141842b",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_e141842b.jpg",
-          "tags": [
-            "good morning",
-            "सुप्रभात",
-            "सुप्रभात",
-            "गणपति बप्पा मोरया",
-            "प्रभु की कृपा से हर काम सफल हो"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
         {
           "id": "suprabhat_4bfbbd08",
           "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_4bfbbd08.jpg",
@@ -404,6 +432,57 @@
             "Good Morning",
             "Jai Bajrangbali",
             "May God keep you healthy always"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suprabhat_c2da41ae",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_c2da41ae.jpg",
+          "tags": [
+            "good morning",
+            "सुप्रभात",
+            "सुप्रभात",
+            "जय बजरंगबली",
+            "हर दिन भगवान का दिया उपहार है"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suprabhat_8374585a",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_8374585a.jpg",
+          "tags": [
+            "good morning",
+            "सुप्रभात",
+            "Good Morning",
+            "Jai Shri Ram",
+            "Every day is a gift from God"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suprabhat_9d4bbe89",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_9d4bbe89.jpg",
+          "tags": [
+            "good morning",
+            "सुप्रभात",
+            "सुप्रभात",
+            "ॐ नमः शिवाय",
+            "आपके घर सुख-शांति बनी रहे"
           ],
           "photo": {
             "x": 0.5,
@@ -1159,114 +1238,6 @@
       "titleHindi": "सुविचार",
       "frames": [
         {
-          "id": "suvichar_f3c2b97d",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_f3c2b97d.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "धन से बड़ा धर्म, और धर्म से बड़ा कुछ नहीं।"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suvichar_451fe925",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_451fe925.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "Righteousness is greater than wealth, and nothing is greater than righteousness."
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suvichar_3b490bdd",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_3b490bdd.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "सच्चा सुख ईश्वर की भक्ति में है।"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suvichar_62aec7e0",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_62aec7e0.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "True happiness lies in devotion to God."
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suvichar_76689e2c",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_76689e2c.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "जो जैसा कर्म करेगा, वैसा फल पाएगा।"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suvichar_41b33e5a",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_41b33e5a.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "As you act, so you shall reap."
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
           "id": "suvichar_a30b3a1e",
           "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_a30b3a1e.jpg",
           "tags": [
@@ -1661,6 +1632,42 @@
             "size": 0.3056,
             "shape": "circle"
           }
+        },
+        {
+          "id": "suvichar_e468348f",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_e468348f.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "ज्ञान बांटने से बढ़ता है।"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suvichar_0253ff81",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_0253ff81.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "Knowledge increases by sharing."
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
         }
       ]
     },
@@ -1669,42 +1676,6 @@
       "titleEnglish": "Gita",
       "titleHindi": "गीता ज्ञान",
       "frames": [
-        {
-          "id": "gita_1",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/gita/gita_1.jpg",
-          "tags": [
-            "gita",
-            "geeta",
-            "गीता",
-            "quote",
-            "सुविचार",
-            "अध्याय 2, श्लोक 47"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.75,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "gita_2",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/gita/gita_2.jpg",
-          "tags": [
-            "gita",
-            "geeta",
-            "गीता",
-            "quote",
-            "सुविचार",
-            "अध्याय 4, श्लोक 7"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.75,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
         {
           "id": "gita_3",
           "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/gita/gita_3.jpg",
@@ -1812,6 +1783,42 @@
             "size": 0.3056,
             "shape": "circle"
           }
+        },
+        {
+          "id": "gita_f7b91b0c",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/gita/gita_f7b91b0c.jpg",
+          "tags": [
+            "gita",
+            "geeta",
+            "गीता",
+            "quote",
+            "सुविचार",
+            "Chapter 6, Verse 5"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.75,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "gita_82b6227d",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/gita/gita_82b6227d.jpg",
+          "tags": [
+            "gita",
+            "geeta",
+            "गीता",
+            "quote",
+            "सुविचार",
+            "Chapter 2, Verse 14"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.75,
+            "size": 0.3056,
+            "shape": "circle"
+          }
         }
       ]
     },
@@ -1820,42 +1827,6 @@
       "titleEnglish": "Good Night",
       "titleHindi": "शुभ रात्रि",
       "frames": [
-        {
-          "id": "shubh_ratri_bca2e8b0",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/shubh_ratri/shubh_ratri_bca2e8b0.jpg",
-          "tags": [
-            "good night",
-            "shubh ratri",
-            "शुभ रात्रि",
-            "शुभ रात्रि",
-            "ॐ नमः शिवाय",
-            "राम नाम लेकर सोइए"
-          ],
-          "photo": {
-            "x": 0.7407,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "shubh_ratri_496d1fd5",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/shubh_ratri/shubh_ratri_496d1fd5.jpg",
-          "tags": [
-            "good night",
-            "shubh ratri",
-            "शुभ रात्रि",
-            "Good Night",
-            "Radhe Radhe",
-            "Sleep with Ram's name on your lips"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
         {
           "id": "shubh_ratri_a68c4e8c",
           "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/shubh_ratri/shubh_ratri_a68c4e8c.jpg",
@@ -1917,6 +1888,42 @@
           ],
           "photo": {
             "x": 0.7407,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "shubh_ratri_5b90234e",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/shubh_ratri/shubh_ratri_5b90234e.jpg",
+          "tags": [
+            "good night",
+            "shubh ratri",
+            "शुभ रात्रि",
+            "शुभ रात्रि",
+            "राधे राधे",
+            "प्रभु आपको सुख और शांति की नींद दें"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "shubh_ratri_a42c6dbf",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/shubh_ratri/shubh_ratri_a42c6dbf.jpg",
+          "tags": [
+            "good night",
+            "shubh ratri",
+            "शुभ रात्रि",
+            "Good Night",
+            "Om Namah Shivaya",
+            "May God give you peaceful sleep"
+          ],
+          "photo": {
+            "x": 0.5,
             "y": 0.8047,
             "size": 0.3056,
             "shape": "circle"
