@@ -1,0 +1,64 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "दो, ग्यारह, बीस या उनतीस तारीख़ को जन्म हुआ है? तो तुम्हारा दिल सबसे साफ़ है!",
+   "hash": "115451e4314f",
+   "sec": 6.15
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "मूलांक दो, रूलिंग प्लैनेट चंद्रमा। दिल से सोचते हो, और दिल से ही जीते हो।",
+   "hash": "93b331f10c21",
+   "sec": 5.82
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "बिना बोले दूसरों का दर्द समझ जाते हो।",
+   "hash": "b81c32983395",
+   "sec": 2.75
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "मन चाँद जैसा, कभी पूरा ख़ुश, कभी थोड़ा उदास।",
+   "hash": "581624920b08",
+   "sec": 3.49
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "बस एक कमी, छोटी सी बात भी रात भर सोचते रहते हो।",
+   "hash": "c65f5edc520e",
+   "sec": 3.56
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "सबसे पक्की दोस्ती मूलांक एक और पाँच से।",
+   "hash": "9d98cd9973ad",
+   "sec": 3.25
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "उस दोस्त को भेजो जो बिल्कुल ऐसा है।",
+   "hash": "26d5db07afdd",
+   "sec": 2.5
+  },
+  {
+   "i": 8,
+   "file": "08.wav",
+   "text": "रोज़ का राशिफल और न्यूमरोलॉजी, पढ़ो मंत्राज़ ऐप में।",
+   "hash": "e13f422dc0f0",
+   "sec": 4.27
+  }
+ ]
+}
