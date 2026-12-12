@@ -322,57 +322,6 @@
       "titleHindi": "सुप्रभात",
       "frames": [
         {
-          "id": "suprabhat_4bfbbd08",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_4bfbbd08.jpg",
-          "tags": [
-            "good morning",
-            "सुप्रभात",
-            "Good Morning",
-            "Jai Shri Ram",
-            "May God make every task a success"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suprabhat_031b5d5a",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_031b5d5a.jpg",
-          "tags": [
-            "good morning",
-            "सुप्रभात",
-            "सुप्रभात",
-            "राधे राधे",
-            "नई सुबह, नई उम्मीदें"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suprabhat_1f070fe1",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_1f070fe1.jpg",
-          "tags": [
-            "good morning",
-            "सुप्रभात",
-            "Good Morning",
-            "Jai Mata Di",
-            "A new morning, new hopes"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
           "id": "suprabhat_4cb3dcd1",
           "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_4cb3dcd1.jpg",
           "tags": [
@@ -483,6 +432,57 @@
             "सुप्रभात",
             "ॐ नमः शिवाय",
             "आपके घर सुख-शांति बनी रहे"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suprabhat_a975d885",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_a975d885.jpg",
+          "tags": [
+            "good morning",
+            "सुप्रभात",
+            "Good Morning",
+            "Om Namo Narayanaya",
+            "May peace and joy fill your home"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suprabhat_f512de68",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_f512de68.jpg",
+          "tags": [
+            "good morning",
+            "सुप्रभात",
+            "सुप्रभात",
+            "गणपति बप्पा मोरया",
+            "सच्चे मन से की गई प्रार्थना कभी व्यर्थ नहीं जाती"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suprabhat_1a4294b3",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_1a4294b3.jpg",
+          "tags": [
+            "good morning",
+            "सुप्रभात",
+            "Good Morning",
+            "Jai Shri Ram",
+            "A true prayer is never wasted"
           ],
           "photo": {
             "x": 0.5,
@@ -1238,114 +1238,6 @@
       "titleHindi": "सुविचार",
       "frames": [
         {
-          "id": "suvichar_a30b3a1e",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_a30b3a1e.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "सत्य परेशान हो सकता है, पराजित नहीं।"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suvichar_3c60c59e",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_3c60c59e.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "Truth may be troubled, but it cannot be defeated."
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suvichar_70556d89",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_70556d89.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "शांति से बड़ी कोई शक्ति नहीं।"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suvichar_bfae08d3",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_bfae08d3.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "There is no power greater than peace."
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suvichar_eb6a06d8",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_eb6a06d8.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "मृत्यु सत्य है, पर आत्मा अमर है।"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suvichar_ef70e8f9",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_ef70e8f9.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "Death is truth, but the soul is immortal."
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
           "id": "suvichar_e08e9d85",
           "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_e08e9d85.jpg",
           "tags": [
@@ -1668,6 +1560,114 @@
             "size": 0.3056,
             "shape": "circle"
           }
+        },
+        {
+          "id": "suvichar_3d2a75b3",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_3d2a75b3.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "जो दूसरों की भलाई करता है, वही सच्चा भक्त है।"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suvichar_3dcc7652",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_3dcc7652.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "He who works for the welfare of others is truly devoted."
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suvichar_edfd1ce4",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_edfd1ce4.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "कर्मशील रहो, निष्क्रियता मृत्यु समान है।"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suvichar_fd2d3d85",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_fd2d3d85.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "To remain active is life; inactivity is like death."
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suvichar_602cb08c",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_602cb08c.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "संतोष सबसे बड़ी दौलत है।"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suvichar_727b865c",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_727b865c.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "Contentment is the greatest wealth."
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
         }
       ]
     },
@@ -1676,42 +1676,6 @@
       "titleEnglish": "Gita",
       "titleHindi": "गीता ज्ञान",
       "frames": [
-        {
-          "id": "gita_3",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/gita/gita_3.jpg",
-          "tags": [
-            "gita",
-            "geeta",
-            "गीता",
-            "quote",
-            "सुविचार",
-            "अध्याय 6, श्लोक 5"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.75,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "gita_4",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/gita/gita_4.jpg",
-          "tags": [
-            "gita",
-            "geeta",
-            "गीता",
-            "quote",
-            "सुविचार",
-            "अध्याय 2, श्लोक 14"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.75,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
         {
           "id": "gita_5",
           "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/gita/gita_5.jpg",
@@ -1819,6 +1783,42 @@
             "size": 0.3056,
             "shape": "circle"
           }
+        },
+        {
+          "id": "gita_0af31937",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/gita/gita_0af31937.jpg",
+          "tags": [
+            "gita",
+            "geeta",
+            "गीता",
+            "quote",
+            "सुविचार",
+            "Chapter 9, Verse 22"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.75,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "gita_c4dd3f6e",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/gita/gita_c4dd3f6e.jpg",
+          "tags": [
+            "gita",
+            "geeta",
+            "गीता",
+            "quote",
+            "सुविचार",
+            "Chapter 18, Verse 66"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.75,
+            "size": 0.3056,
+            "shape": "circle"
+          }
         }
       ]
     },
@@ -1827,42 +1827,6 @@
       "titleEnglish": "Good Night",
       "titleHindi": "शुभ रात्रि",
       "frames": [
-        {
-          "id": "shubh_ratri_a68c4e8c",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/shubh_ratri/shubh_ratri_a68c4e8c.jpg",
-          "tags": [
-            "good night",
-            "shubh ratri",
-            "शुभ रात्रि",
-            "शुभ रात्रि",
-            "ॐ नमः शिवाय",
-            "चिंता छोड़िए, प्रभु सब संभाल लेंगे"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "shubh_ratri_0407cae1",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/shubh_ratri/shubh_ratri_0407cae1.jpg",
-          "tags": [
-            "good night",
-            "shubh ratri",
-            "शुभ रात्रि",
-            "Good Night",
-            "Om Namah Shivaya",
-            "Leave your worries, God will take care"
-          ],
-          "photo": {
-            "x": 0.7407,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
         {
           "id": "shubh_ratri_1",
           "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/shubh_ratri/shubh_ratri_1.jpg",
@@ -1921,6 +1885,42 @@
             "Good Night",
             "Om Namah Shivaya",
             "May God give you peaceful sleep"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "shubh_ratri_647c4df0",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/shubh_ratri/shubh_ratri_647c4df0.jpg",
+          "tags": [
+            "good night",
+            "shubh ratri",
+            "शुभ रात्रि",
+            "शुभ रात्रि",
+            "ॐ नमः शिवाय",
+            "महादेव आपकी रक्षा करें"
+          ],
+          "photo": {
+            "x": 0.7407,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "shubh_ratri_9010267d",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/shubh_ratri/shubh_ratri_9010267d.jpg",
+          "tags": [
+            "good night",
+            "shubh ratri",
+            "शुभ रात्रि",
+            "Good Night",
+            "Radhe Radhe",
+            "May Mahadev protect you"
           ],
           "photo": {
             "x": 0.5,
