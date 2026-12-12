@@ -1,0 +1,71 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "तुम्हारी राशि कुंभ, यानी अक्वेरियस है? तो तुम ज़माने से आगे चलते हो!",
+   "hash": "e82b2effa70b",
+   "sec": 5.26
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "कुंभ राशि, स्वामी शनि। दिमाग़ में हमेशा नए नए आइडिया।",
+   "hash": "6c8fb0db66e5",
+   "sec": 4.35
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "दोस्त हर जगह हैं, पर दिल की बात सिर्फ़ दो चार को बताते हो।",
+   "hash": "ec81f4d4e947",
+   "sec": 4.23
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "अपनी आज़ादी सबसे प्यारी, कोई बाँध के नहीं रख सकता।",
+   "hash": "d82dc9073125",
+   "sec": 3.42
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "बस एक कमी, एक बार जो ठान लिया, तो कोई नहीं बदल सकता।",
+   "hash": "8faa93c87c6c",
+   "sec": 3.84
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "सबसे अच्छी जोड़ी मिथुन और तुला राशि के साथ।",
+   "hash": "cd1b77851be2",
+   "sec": 2.9
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "उस दोस्त को भेजो जो बिल्कुल ऐसा है।",
+   "hash": "26d5db07afdd",
+   "sec": 2.5
+  },
+  {
+   "i": 8,
+   "file": "08.wav",
+   "text": "रोज़ का राशिफल पढ़ो मंत्राज़ ऐप में, और एक टैप में स्टेटस पे शेयर करो।",
+   "hash": "84a5acd8a6fa",
+   "sec": 5.24
+  },
+  {
+   "i": 9,
+   "file": "09.wav",
+   "text": "तुम्हारी राशि कुंभ, यानी एक्वेरियस है? तो तुम ज़माने से आगे चलते हो!",
+   "hash": "f03780bdc7b4",
+   "sec": 5.15
+  }
+ ]
+}
