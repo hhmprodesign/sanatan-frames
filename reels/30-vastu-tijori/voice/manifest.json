@@ -1,0 +1,57 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "मेहनत पूरी, फिर भी पैसा टिकता नहीं? कहीं तिजोरी ग़लत जगह तो नहीं?",
+   "hash": "24c2da54b594",
+   "sec": 4.89
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "वास्तु में नॉर्थ दिशा कुबेर जी की मानी जाती है।",
+   "hash": "8e62d6779e3f",
+   "sec": 3.38
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "तिजोरी साउथ-वेस्ट वाले कमरे में रखो, और उसका दरवाज़ा नॉर्थ की तरफ़ खुले।",
+   "hash": "f9d38715cfde",
+   "sec": 4.91
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "तिजोरी को बीम के नीचे, या बाथरूम की दीवार से लगाकर न रखें।",
+   "hash": "1a38a21c0ead",
+   "sec": 4.49
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "और तिजोरी कभी पूरी ख़ाली न छोड़ें।",
+   "hash": "55ac7891ae73",
+   "sec": 2.6
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "उपाय: अंदर लाल कपड़े में थोड़े चावल और एक सिक्का रख दो।",
+   "hash": "26bfd26820e0",
+   "sec": 4.08
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "ऐसे और वास्तु टिप्स के लिए फ़ॉलो करो, और रोज़ की पूजा, आरती और जाप के लिए मंत्राज़ ऐप!",
+   "hash": "7b2c9cd66327",
+   "sec": 5.86
+  }
+ ]
+}
