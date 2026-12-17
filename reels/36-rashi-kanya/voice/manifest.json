@@ -1,0 +1,71 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "तुम्हारी राशि कन्या, यानी वर्गो है? तो लोग तुमसे सलाह लेने ज़रूर आते हैं!",
+   "hash": "70808a3c73cd",
+   "sec": 5.55
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "कन्या राशि, स्वामी बुध। हर काम एकदम सही और साफ़ चाहिए।",
+   "hash": "d76b5f9364cd",
+   "sec": 4.86
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "जो ग़लती कोई न देखे, वो तुम्हें तुरंत दिख जाती है।",
+   "hash": "c162553cb6c6",
+   "sec": 3.59
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "किसी को मदद चाहिए, तो सबसे पहले तुम हाज़िर।",
+   "hash": "6ccc7d44dda7",
+   "sec": 3.26
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "बस एक कमी, एक छोटी सी बात को भी सौ बार सोचते हो।",
+   "hash": "5989168ebf7f",
+   "sec": 3.88
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "सबसे अच्छी जोड़ी वृषभ और मकर राशि के साथ।",
+   "hash": "56d3c675e18e",
+   "sec": 3.41
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "उस दोस्त को भेजो जो बिल्कुल ऐसा है।",
+   "hash": "26d5db07afdd",
+   "sec": 2.5
+  },
+  {
+   "i": 8,
+   "file": "08.wav",
+   "text": "रोज़ का राशिफल पढ़ो मंत्राज़ ऐप में, और एक टैप में स्टेटस पे शेयर करो।",
+   "hash": "84a5acd8a6fa",
+   "sec": 5.24
+  },
+  {
+   "i": 9,
+   "file": "09.wav",
+   "text": "तुम्हारी राशि कन्या, यानी वरगो है? तो लोग तुमसे सलाह लेने ज़रूर आते हैं!",
+   "hash": "764a1beb2c94",
+   "sec": 5.87
+  }
+ ]
+}
