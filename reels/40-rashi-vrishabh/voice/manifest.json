@@ -1,0 +1,71 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "तुम्हारी राशि वृषभ, यानी टॉरस है? तो तुम जो ठान लेते हो, वो करके ही दम लेते हो!",
+   "hash": "4b3cc75ccd47",
+   "sec": 6.55
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "वृषभ राशि, स्वामी शुक्र। अच्छा खाना और आराम, दोनों चाहिए।",
+   "hash": "6e05fd5c461d",
+   "sec": 4.48
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "एक बार जिसे अपना मान लिया, उमर भर साथ निभाते हो।",
+   "hash": "ee5107fddc18",
+   "sec": 3.91
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "धीरे चलते हो, पर मेहनत से पैसा जोड़ के दिखाते हो।",
+   "hash": "ffe349bae60a",
+   "sec": 3.74
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "बस एक कमी, ज़िद पे आ गए, तो कोई हिला नहीं सकता।",
+   "hash": "75fcb637ac2f",
+   "sec": 3.42
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "सबसे अच्छी जोड़ी कन्या और मकर राशि के साथ।",
+   "hash": "9c58a971fa4e",
+   "sec": 3.16
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "उस दोस्त को भेजो जो बिल्कुल ऐसा है।",
+   "hash": "26d5db07afdd",
+   "sec": 2.5
+  },
+  {
+   "i": 8,
+   "file": "08.wav",
+   "text": "रोज़ का राशिफल पढ़ो मंत्राज़ ऐप में, और एक टैप में स्टेटस पे शेयर करो।",
+   "hash": "84a5acd8a6fa",
+   "sec": 5.24
+  },
+  {
+   "i": 9,
+   "file": "09.wav",
+   "text": "तुम्हारी राशि वृषभ, यानी टोरस है? तो तुम जो ठान लेते हो, वो करके ही दम लेते हो!",
+   "hash": "31580bb691ff",
+   "sec": 6.91
+  }
+ ]
+}
