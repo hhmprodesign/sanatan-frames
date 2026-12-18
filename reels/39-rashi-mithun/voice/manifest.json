@@ -1,0 +1,71 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "तुम्हारी राशि मिथुन, यानी जेमिनाई है? तो तुम्हारा दिमाग़ कभी रुकता ही नहीं!",
+   "hash": "114cddf262b9",
+   "sec": 5.77
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "मिथुन राशि, स्वामी बुध। बातों में तुमसे कोई जीत नहीं सकता।",
+   "hash": "9c36fec8d22c",
+   "sec": 4.16
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "एक पल फ़ुल मस्ती, अगले पल गहरी सोच।",
+   "hash": "1890cf18b78d",
+   "sec": 2.84
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "हर चीज़ जाननी है, हर सवाल का जवाब चाहिए।",
+   "hash": "20a758ec05b2",
+   "sec": 2.95
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "बस एक कमी, मन एक जगह टिकता नहीं, काम अधूरे छूट जाते हैं।",
+   "hash": "a29316fe01e6",
+   "sec": 4.32
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "सबसे अच्छी जोड़ी तुला और कुंभ राशि के साथ।",
+   "hash": "ed7f15e7d7fa",
+   "sec": 3.19
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "उस दोस्त को भेजो जो बिल्कुल ऐसा है।",
+   "hash": "26d5db07afdd",
+   "sec": 2.5
+  },
+  {
+   "i": 8,
+   "file": "08.wav",
+   "text": "रोज़ का राशिफल पढ़ो मंत्राज़ ऐप में, और एक टैप में स्टेटस पे शेयर करो।",
+   "hash": "84a5acd8a6fa",
+   "sec": 5.24
+  },
+  {
+   "i": 9,
+   "file": "09.wav",
+   "text": "तुम्हारी राशि मिथुन, यानी जेमिनी है? तो तुम्हारा दिमाग़ कभी रुकता ही नहीं!",
+   "hash": "dceda1060d15",
+   "sec": 5.53
+  }
+ ]
+}
