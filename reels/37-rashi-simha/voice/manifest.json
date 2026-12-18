@@ -1,0 +1,71 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "तुम्हारी राशि सिंह, यानी लियो है? तो तुम झुकना नहीं, जीतना जानते हो!",
+   "hash": "7a84549d52ff",
+   "sec": 5.48
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "सिंह राशि, स्वामी सूर्य। जहाँ खड़े हो जाओ, वहीं सबकी नज़र।",
+   "hash": "a1b3bb35ff10",
+   "sec": 4.57
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "दिल इतना बड़ा, कि अपनों पे सब कुछ लुटा देते हो।",
+   "hash": "f6eba6194e00",
+   "sec": 3.46
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "मुश्किल वक़्त में सबसे आगे, सबको हिम्मत देते हो।",
+   "hash": "045a139fdf1c",
+   "sec": 3.01
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "बस एक कमी, तारीफ़ न मिले, तो मूड तुरंत ख़राब।",
+   "hash": "423c35d67df1",
+   "sec": 3.69
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "सबसे अच्छी जोड़ी मेष और धनु राशि के साथ।",
+   "hash": "0cb16c9dd7ac",
+   "sec": 3.02
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "उस दोस्त को भेजो जो बिल्कुल ऐसा है।",
+   "hash": "26d5db07afdd",
+   "sec": 2.5
+  },
+  {
+   "i": 8,
+   "file": "08.wav",
+   "text": "रोज़ का राशिफल पढ़ो मंत्राज़ ऐप में, और एक टैप में स्टेटस पे शेयर करो।",
+   "hash": "84a5acd8a6fa",
+   "sec": 5.24
+  },
+  {
+   "i": 9,
+   "file": "09.wav",
+   "text": "तुम्हारी राशि सिंह, यानी लीओ है? तो तुम झुकना नहीं, जीतना जानते हो!",
+   "hash": "02e3562b891a",
+   "sec": 5.17
+  }
+ ]
+}
