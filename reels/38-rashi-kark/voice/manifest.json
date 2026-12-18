@@ -1,0 +1,71 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "तुम्हारी राशि कर्क, यानी कैंसर है? तो तुम घर से दूर कभी ख़ुश नहीं रहते!",
+   "hash": "67edb02158ff",
+   "sec": 5.31
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "कर्क राशि, स्वामी चंद्रमा। बाहर से सख़्त, अंदर से बिल्कुल नरम।",
+   "hash": "7e855a3e9c01",
+   "sec": 5.0
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "परिवार सबसे पहले, अपनों के लिए कुछ भी कर जाते हो।",
+   "hash": "c01ff8ed94ab",
+   "sec": 3.54
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "पुरानी यादें, पुराने लोग, सब दिल में संभाल के रखते हो।",
+   "hash": "4e90c225faa3",
+   "sec": 3.84
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "बस एक कमी, छोटी सी बात भी दिल पे ले लेते हो।",
+   "hash": "6130d8a3b2aa",
+   "sec": 3.18
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "सबसे अच्छी जोड़ी वृश्चिक और मीन राशि के साथ।",
+   "hash": "fce0bee6f4bd",
+   "sec": 3.34
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "उस दोस्त को भेजो जो बिल्कुल ऐसा है।",
+   "hash": "26d5db07afdd",
+   "sec": 2.5
+  },
+  {
+   "i": 8,
+   "file": "08.wav",
+   "text": "रोज़ का राशिफल पढ़ो मंत्राज़ ऐप में, और एक टैप में स्टेटस पे शेयर करो।",
+   "hash": "84a5acd8a6fa",
+   "sec": 5.24
+  },
+  {
+   "i": 9,
+   "file": "09.wav",
+   "text": "तुम्हारी राशि कर्क, यानी कैन्सर है? तो तुम घर से दूर कभी ख़ुश नहीं रहते!",
+   "hash": "f8d759c05ca0",
+   "sec": 5.39
+  }
+ ]
+}
