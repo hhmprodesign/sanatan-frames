@@ -1,0 +1,50 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "टॉप थ्री राशि, जो सबसे ज़्यादा ओवरथिंक करती हैं! नंबर वन पे कहीं तुम तो नहीं?",
+   "hash": "19a4c42f33ea",
+   "sec": 5.82
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "नंबर थ्री, कर्क! एक छोटी सी बात पे भी, पूरी रात ओवरथिंकिंग चलती है।",
+   "hash": "365413802e0a",
+   "sec": 5.13
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "नंबर टू, मीन! एक रैंडम थॉट से, पूरी मूवी बना लेते हैं।",
+   "hash": "198af4bf7f76",
+   "sec": 4.42
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "और नंबर वन, कन्या! एक मैसेज भेजने से पहले, सौ बार टाइप, डिलीट, और फिर ओवरथिंक!",
+   "hash": "ad731823874d",
+   "sec": 6.77
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "अपने उस ओवरथिंकर दोस्त को टैग करो! डेली राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "cb7b4817f0c1",
+   "sec": 5.2
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "क्या तुम भी हर बात पे ओवरथिंक करते हो? टॉप थ्री राशि, जो सबसे ज़्यादा ओवरथिंक करती हैं!",
+   "hash": "083d13240bb0",
+   "sec": 6.61
+  }
+ ]
+}
