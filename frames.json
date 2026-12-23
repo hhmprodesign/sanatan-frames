@@ -1,164 +1,6 @@
 {
   "categories": [
     {
-      "id": "dattatreya_jayanti",
-      "titleEnglish": "Dattatreya Jayanti",
-      "titleHindi": "दत्तात्रेय जयंती",
-      "festivals": [
-        "Dattatreya Jayanti",
-        "दत्तात्रेय जयंती"
-      ],
-      "frames": [
-        {
-          "id": "dattatreya_jayanti_c1b99017",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/dattatreya_jayanti/dattatreya_jayanti_c1b99017.jpg",
-          "tags": [
-            "dattatreya jayanti",
-            "दत्तात्रेय जयंती",
-            "दत्तात्रेय जयंती",
-            "श्री गुरुदेव दत्त",
-            "की हार्दिक शुभकामनाएँ"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "dattatreya_jayanti_2cc2b6eb",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/dattatreya_jayanti/dattatreya_jayanti_2cc2b6eb.jpg",
-          "tags": [
-            "dattatreya jayanti",
-            "दत्तात्रेय जयंती",
-            "दत्तात्रेय जयंती",
-            "श्री गुरुदेव दत्त",
-            "दत्तात्रेय जयंती की हार्दिक शुभकामनाएँ"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "dattatreya_jayanti_5327dec0",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/dattatreya_jayanti/dattatreya_jayanti_5327dec0.jpg",
-          "tags": [
-            "dattatreya jayanti",
-            "दत्तात्रेय जयंती",
-            "Dattatreya Jayanti",
-            "Shri Gurudev Datta",
-            "Warm wishes to you and your family"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "dattatreya_jayanti_c5880db6",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/dattatreya_jayanti/dattatreya_jayanti_c5880db6.jpg",
-          "tags": [
-            "dattatreya jayanti",
-            "दत्तात्रेय जयंती",
-            "Dattatreya Jayanti",
-            "Shri Gurudev Datta",
-            "Warm wishes to you and your family!"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        }
-      ]
-    },
-    {
-      "id": "purnima",
-      "titleEnglish": "Margashirsha Purnima",
-      "titleHindi": "मार्गशीर्ष पूर्णिमा",
-      "festivals": [
-        "Margashirsha Purnima",
-        "मार्गशीर्ष पूर्णिमा"
-      ],
-      "frames": [
-        {
-          "id": "purnima_762e4262",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/purnima/purnima_762e4262.jpg",
-          "tags": [
-            "margashirsha purnima",
-            "मार्गशीर्ष पूर्णिमा",
-            "मार्गशीर्ष पूर्णिमा",
-            "ॐ नमो नारायणाय",
-            "मार्गशीर्ष पूर्णिमा की हार्दिक शुभकामनाएँ"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "purnima_0af35f9b",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/purnima/purnima_0af35f9b.jpg",
-          "tags": [
-            "margashirsha purnima",
-            "मार्गशीर्ष पूर्णिमा",
-            "मार्गशीर्ष पूर्णिमा",
-            "ॐ नमो नारायणाय",
-            "की हार्दिक शुभकामनाएँ"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "purnima_a2c6aebe",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/purnima/purnima_a2c6aebe.jpg",
-          "tags": [
-            "margashirsha purnima",
-            "मार्गशीर्ष पूर्णिमा",
-            "Margashirsha Purnima",
-            "Om Namo Narayanaya",
-            "Warm wishes to you and your family!"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "purnima_4a927aba",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/purnima/purnima_4a927aba.jpg",
-          "tags": [
-            "margashirsha purnima",
-            "मार्गशीर्ष पूर्णिमा",
-            "Margashirsha Purnima",
-            "Om Namo Narayanaya",
-            "Warm wishes to you and your family"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        }
-      ]
-    },
-    {
       "id": "sankashti",
       "titleEnglish": "Akhuratha Sankashti",
       "titleHindi": "अखुरथ संकष्टी चतुर्थी",
@@ -317,61 +159,89 @@
       ]
     },
     {
+      "id": "ekadashi",
+      "titleEnglish": "Saphala Ekadashi",
+      "titleHindi": "सफला एकादशी",
+      "festivals": [
+        "Saphala Ekadashi",
+        "सफला एकादशी"
+      ],
+      "frames": [
+        {
+          "id": "ekadashi_ba294ed2",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/ekadashi/ekadashi_ba294ed2.jpg",
+          "tags": [
+            "saphala ekadashi",
+            "सफला एकादशी",
+            "सफला एकादशी",
+            "ॐ नमो भगवते वासुदेवाय",
+            "श्री हरि की कृपा सदा बनी रहे"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "ekadashi_6d3f1d18",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/ekadashi/ekadashi_6d3f1d18.jpg",
+          "tags": [
+            "saphala ekadashi",
+            "सफला एकादशी",
+            "सफला एकादशी",
+            "ॐ नमो भगवते वासुदेवाय",
+            "श्री हरि की कृपा सदा बनी रहे"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "ekadashi_d20e05a0",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/ekadashi/ekadashi_d20e05a0.jpg",
+          "tags": [
+            "saphala ekadashi",
+            "सफला एकादशी",
+            "Saphala Ekadashi",
+            "Om Namo Bhagavate Vasudevaya",
+            "May Shri Hari bless you always"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "ekadashi_88f54532",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/ekadashi/ekadashi_88f54532.jpg",
+          "tags": [
+            "saphala ekadashi",
+            "सफला एकादशी",
+            "Saphala Ekadashi",
+            "Om Namo Bhagavate Vasudevaya",
+            "May Shri Hari bless you always"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        }
+      ]
+    },
+    {
       "id": "suprabhat",
       "titleEnglish": "Good Morning",
       "titleHindi": "सुप्रभात",
       "frames": [
-        {
-          "id": "suprabhat_1a4294b3",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_1a4294b3.jpg",
-          "tags": [
-            "good morning",
-            "सुप्रभात",
-            "Good Morning",
-            "Jai Shri Ram",
-            "A true prayer is never wasted"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suprabhat_403d354c",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_403d354c.jpg",
-          "tags": [
-            "good morning",
-            "सुप्रभात",
-            "सुप्रभात",
-            "राधे राधे",
-            "आज का दिन खुशियों से भरा हो"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suprabhat_f68df008",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_f68df008.jpg",
-          "tags": [
-            "good morning",
-            "सुप्रभात",
-            "Good Morning",
-            "Jai Mata Di",
-            "May today be full of happiness"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
         {
           "id": "suprabhat_0e42c3e4",
           "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_0e42c3e4.jpg",
@@ -483,6 +353,57 @@
             "सुप्रभात",
             "ॐ नमः शिवाय",
             "आपका दिन मंगलमय हो"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suprabhat_dab9492c",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_dab9492c.jpg",
+          "tags": [
+            "good morning",
+            "सुप्रभात",
+            "Good Morning",
+            "Om Namo Narayanaya",
+            "Have a blessed day"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suprabhat_e141842b",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_e141842b.jpg",
+          "tags": [
+            "good morning",
+            "सुप्रभात",
+            "सुप्रभात",
+            "गणपति बप्पा मोरया",
+            "प्रभु की कृपा से हर काम सफल हो"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suprabhat_4bfbbd08",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suprabhat/suprabhat_4bfbbd08.jpg",
+          "tags": [
+            "good morning",
+            "सुप्रभात",
+            "Good Morning",
+            "Jai Shri Ram",
+            "May God make every task a success"
           ],
           "photo": {
             "x": 0.5,
@@ -1238,114 +1159,6 @@
       "titleHindi": "सुविचार",
       "frames": [
         {
-          "id": "suvichar_5b43ce42",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_5b43ce42.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "जो त्यागी है, वही सच्चा ज्ञानी है।"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suvichar_5fd655b1",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_5fd655b1.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "He who renounces is truly wise."
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suvichar_3b8ea2c7",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_3b8ea2c7.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "सत्य, अहिंसा और प्रेम ही धर्म के आधार हैं।"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suvichar_3a64bfa2",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_3a64bfa2.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "Truth, non-violence, and love are the foundations of faith."
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suvichar_788c8d53",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_788c8d53.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "ज्ञान का दीप जलाओ, अज्ञान अपने आप मिट जाएगा।"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "suvichar_985a58e8",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_985a58e8.jpg",
-          "tags": [
-            "suvichar",
-            "सुविचार",
-            "quote",
-            "motivation",
-            "thought",
-            "Ignite the lamp of knowledge, and ignorance will disappear."
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
           "id": "suvichar_30880484",
           "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_30880484.jpg",
           "tags": [
@@ -1668,6 +1481,186 @@
             "size": 0.3056,
             "shape": "circle"
           }
+        },
+        {
+          "id": "suvichar_6582c8ba",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_6582c8ba.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "भगवान का सुमिरन करने से सभी कष्ट दूर हो जाते हैं।"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suvichar_ea784e68",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_ea784e68.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "Remembrance of God dispels all difficulties."
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suvichar_18f70528",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_18f70528.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "जो अपने मन को जीत लेता है, वह संसार को जीत लेता है।"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suvichar_0917d2dd",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_0917d2dd.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "He who conquers the mind conquers the world."
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suvichar_903b1ebb",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_903b1ebb.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "सच्चा ज्ञान वही है जो आत्मा को शांति दे।"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suvichar_f7cc9f7c",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_f7cc9f7c.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "True wisdom grants peace to the soul."
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suvichar_b992f817",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_b992f817.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "हर दिन को एक नई शुरुआत की तरह जियो।"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suvichar_d2ece971",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_d2ece971.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "Live every day as a new beginning."
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suvichar_4933ddaf",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_4933ddaf.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "सच्चा प्रेम निःस्वार्थ होता है।"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "suvichar_f5830c18",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/suvichar/suvichar_f5830c18.jpg",
+          "tags": [
+            "suvichar",
+            "सुविचार",
+            "quote",
+            "motivation",
+            "thought",
+            "True love is always selfless."
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
         }
       ]
     },
@@ -1676,42 +1669,6 @@
       "titleEnglish": "Gita",
       "titleHindi": "गीता ज्ञान",
       "frames": [
-        {
-          "id": "gita_a8925172",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/gita/gita_a8925172.jpg",
-          "tags": [
-            "gita",
-            "geeta",
-            "गीता",
-            "quote",
-            "सुविचार",
-            "अध्याय 9, श्लोक 26"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.75,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "gita_d8e95d13",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/gita/gita_d8e95d13.jpg",
-          "tags": [
-            "gita",
-            "geeta",
-            "गीता",
-            "quote",
-            "सुविचार",
-            "Chapter 9, Verse 26"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.75,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
         {
           "id": "gita_84462137",
           "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/gita/gita_84462137.jpg",
@@ -1819,6 +1776,42 @@
             "size": 0.3056,
             "shape": "circle"
           }
+        },
+        {
+          "id": "gita_3",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/gita/gita_3.jpg",
+          "tags": [
+            "gita",
+            "geeta",
+            "गीता",
+            "quote",
+            "सुविचार",
+            "अध्याय 6, श्लोक 5"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.75,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "gita_4",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/gita/gita_4.jpg",
+          "tags": [
+            "gita",
+            "geeta",
+            "गीता",
+            "quote",
+            "सुविचार",
+            "अध्याय 2, श्लोक 14"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.75,
+            "size": 0.3056,
+            "shape": "circle"
+          }
         }
       ]
     },
@@ -1827,42 +1820,6 @@
       "titleEnglish": "Good Night",
       "titleHindi": "शुभ रात्रि",
       "frames": [
-        {
-          "id": "shubh_ratri_9e14310c",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/shubh_ratri/shubh_ratri_9e14310c.jpg",
-          "tags": [
-            "good night",
-            "shubh ratri",
-            "शुभ रात्रि",
-            "शुभ रात्रि",
-            "राधे राधे",
-            "मीठे सपनों के साथ शुभ रात्रि"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
-        {
-          "id": "shubh_ratri_cbed20dd",
-          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/shubh_ratri/shubh_ratri_cbed20dd.jpg",
-          "tags": [
-            "good night",
-            "shubh ratri",
-            "शुभ रात्रि",
-            "Good Night",
-            "Om Namah Shivaya",
-            "Sweet dreams, good night"
-          ],
-          "photo": {
-            "x": 0.5,
-            "y": 0.8047,
-            "size": 0.3056,
-            "shape": "circle"
-          }
-        },
         {
           "id": "shubh_ratri_bca2e8b0",
           "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/shubh_ratri/shubh_ratri_bca2e8b0.jpg",
@@ -1927,6 +1884,36 @@
             "Good Night",
             "Om Namah Shivaya",
             "Leave your worries, God will take care"
+          ],
+          "photo": {
+            "x": 0.7407,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "shubh_ratri_1",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/shubh_ratri/shubh_ratri_1.jpg",
+          "tags": [
+            "good night",
+            "shubh ratri",
+            "शुभ रात्रि"
+          ],
+          "photo": {
+            "x": 0.5,
+            "y": 0.8047,
+            "size": 0.3056,
+            "shape": "circle"
+          }
+        },
+        {
+          "id": "shubh_ratri_2",
+          "imageUrl": "https://raw.githubusercontent.com/hhmprodesign/sanatan-frames/main/status/shubh_ratri/shubh_ratri_2.jpg",
+          "tags": [
+            "good night",
+            "shubh ratri",
+            "शुभ रात्रि"
           ],
           "photo": {
             "x": 0.7407,
