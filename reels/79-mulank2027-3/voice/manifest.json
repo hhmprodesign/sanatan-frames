@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "तीन, बारह, इक्कीस या तीस तारीख़ को जन्म हुआ है? दो हज़ार सत्ताईस चमकेगा, बस एक वादा मत कीजिए! उपाय आख़िर में।",
+   "hash": "66e66375cad3",
+   "sec": 9.13
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "तरक़्क़ी के योग हैं, और सलाह की क़दर होगी।",
+   "hash": "8b1e21bb6208",
+   "sec": 2.77
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "बस वो वादा मत कीजिए जो निभा ना सकें।",
+   "hash": "3684a205acf4",
+   "sec": 2.83
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: हर थर्सडे केले के पेड़ की पूजा।",
+   "hash": "642303730976",
+   "sec": 2.97
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मूलांक तीन वाले अपनों को भेजिए! रोज़ का अंक ज्योतिष, मंत्राज़ ऐप पे।",
+   "hash": "8a25519d6c33",
+   "sec": 5.7
+  }
+ ]
+}

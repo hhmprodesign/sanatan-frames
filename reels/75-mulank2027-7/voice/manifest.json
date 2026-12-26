@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "सात, सोलह या पच्चीस तारीख़ को जन्म हुआ है? दो हज़ार सत्ताईस में आपकी ताक़त ही आपको अकेला कर सकती है! उपाय आख़िर में।",
+   "hash": "a073a6d6e028",
+   "sec": 9.22
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "वो ताक़त है गहरी सोच। पढ़ाई और रिसर्च में आगे बढ़ेंगे।",
+   "hash": "fd3698a3b68b",
+   "sec": 3.96
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "बस चुप मत रहिए, अपनों से बात कीजिए।",
+   "hash": "52c4cd95b232",
+   "sec": 2.84
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: गणेश जी की पूजा और ध्यान।",
+   "hash": "5e0553f9dff3",
+   "sec": 2.94
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मूलांक सात वाले अपनों को भेजिए! रोज़ का अंक ज्योतिष, मंत्राज़ ऐप पे।",
+   "hash": "84bf3fad7ba5",
+   "sec": 5.62
+  }
+ ]
+}

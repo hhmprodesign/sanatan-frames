@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "एक, दस, उन्नीस या अट्ठाईस तारीख़ को जन्म हुआ है? दो हज़ार सत्ताईस में अकेले नहीं, साथ में जीतेंगे! उपाय आख़िर में।",
+   "hash": "4a4429c549b1",
+   "sec": 8.96
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "पार्टनरशिप और प्रमोशन, दोनों के योग हैं।",
+   "hash": "8834b9ca8e6b",
+   "sec": 3.03
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "बस ईगो और दिखावे के ख़र्च से बचिए।",
+   "hash": "7c7981953007",
+   "sec": 2.71
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: रोज़ सुबह सूर्य देव को जल।",
+   "hash": "a51e4a2a046c",
+   "sec": 2.67
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मूलांक एक वाले अपनों को भेजिए! रोज़ का अंक ज्योतिष, मंत्राज़ ऐप पे।",
+   "hash": "616e14f8e4e0",
+   "sec": 5.42
+  }
+ ]
+}

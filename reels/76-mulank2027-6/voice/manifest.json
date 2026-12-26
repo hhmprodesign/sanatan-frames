@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "छह, पंद्रह या चौबीस तारीख़ को जन्म हुआ है? दो हज़ार सत्ताईस में पैसा भी, प्यार भी! पर एक आदत रोकेगी। उपाय आख़िर में।",
+   "hash": "4db0fafbb519",
+   "sec": 9.35
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "कमाई बढ़ने के, और शादी के योग हैं।",
+   "hash": "5c6641989a87",
+   "sec": 2.55
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "वो आदत है शॉपिंग! हर महीने कुछ बचाइए।",
+   "hash": "3dff4731315a",
+   "sec": 3.25
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: हर फ्राइडे माँ लक्ष्मी को सफ़ेद फूल।",
+   "hash": "1def8418f2f7",
+   "sec": 3.13
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मूलांक छह वाले अपनों को भेजिए! रोज़ का अंक ज्योतिष, मंत्राज़ ऐप पे।",
+   "hash": "3fa75c39e6b1",
+   "sec": 5.53
+  }
+ ]
+}

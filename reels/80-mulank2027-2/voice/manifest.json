@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "दो, ग्यारह, बीस या उनतीस तारीख़ को जन्म हुआ है? दो हज़ार सत्ताईस का अंक भी दो है, ये साल आपका है! उपाय आख़िर में।",
+   "hash": "f38586ba8b9e",
+   "sec": 9.29
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "रिश्ते गहरे होंगे, शादी के भी योग हैं।",
+   "hash": "477d29406e1c",
+   "sec": 2.81
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "बस भावनाओं में आकर उधार मत दीजिए।",
+   "hash": "845b4bbea658",
+   "sec": 2.62
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: हर मंडे शिवलिंग पर दूध।",
+   "hash": "9bb5e0cfdd7d",
+   "sec": 2.58
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मूलांक दो वाले अपनों को भेजिए! रोज़ का अंक ज्योतिष, मंत्राज़ ऐप पे।",
+   "hash": "31735c067e2f",
+   "sec": 5.57
+  }
+ ]
+}

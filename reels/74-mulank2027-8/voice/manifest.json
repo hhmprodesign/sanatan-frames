@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "आठ, सत्रह या छब्बीस तारीख़ को जन्म हुआ है? दो हज़ार सत्ताईस में इनाम मिलेगा, पर थोड़ा रुक के! उपाय आख़िर में।",
+   "hash": "ad406f0b20d1",
+   "sec": 8.89
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "साल का दूसरा हिस्सा ज़्यादा अच्छा रहेगा।",
+   "hash": "e08eaac0aea2",
+   "sec": 2.69
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "बस बिना लिखे बड़ा उधार मत दीजिए, और कमर संभालिए।",
+   "hash": "fc2f6dddf4dd",
+   "sec": 3.73
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: हर सैटरडे सरसों के तेल का दीया।",
+   "hash": "3f1471cf41bf",
+   "sec": 2.88
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मूलांक आठ वाले अपनों को भेजिए! रोज़ का अंक ज्योतिष, मंत्राज़ ऐप पे।",
+   "hash": "0f9680d0f58b",
+   "sec": 6.29
+  }
+ ]
+}

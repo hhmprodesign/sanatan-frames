@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "चार, तेरह, बाईस या इकत्तीस तारीख़ को जन्म हुआ है? दो हज़ार सत्ताईस में एक शॉर्टकट महँगा पड़ेगा! उपाय आख़िर में।",
+   "hash": "242c8d5071ff",
+   "sec": 8.66
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "ऑनलाइन काम और विदेश से अच्छे मौके आ सकते हैं।",
+   "hash": "1050daf41ec6",
+   "sec": 3.39
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "बस पैसा डबल वाली स्कीम से दूर रहिए।",
+   "hash": "0bc900af453f",
+   "sec": 2.81
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: हर मंडे शिवलिंग पर जल।",
+   "hash": "fb5c2e8c63eb",
+   "sec": 2.54
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मूलांक चार वाले अपनों को भेजिए! रोज़ का अंक ज्योतिष, मंत्राज़ ऐप पे।",
+   "hash": "08e64ad64a7b",
+   "sec": 6.01
+  }
+ ]
+}

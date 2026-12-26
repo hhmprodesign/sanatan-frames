@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "पाँच, चौदह या तेईस तारीख़ को जन्म हुआ है? दो हज़ार सत्ताईस में एक सिग्नेचर फँसा सकता है! उपाय आख़िर में।",
+   "hash": "4d487a5cd344",
+   "sec": 8.45
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "नए लोग, नए सफ़र, और नए मौके मिलेंगे।",
+   "hash": "0f55899ce189",
+   "sec": 3.12
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "बस पूरा पढ़िए, फिर साइन कीजिए।",
+   "hash": "7cd719244fb2",
+   "sec": 2.5
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: हर वेडनेसडे गणेश जी को दूर्वा।",
+   "hash": "be81f8227891",
+   "sec": 2.73
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मूलांक पाँच वाले अपनों को भेजिए! रोज़ का अंक ज्योतिष, मंत्राज़ ऐप पे।",
+   "hash": "90cf9855e69f",
+   "sec": 5.89
+  }
+ ]
+}
