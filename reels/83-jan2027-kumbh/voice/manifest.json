@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "कुंभ राशि! जनवरी के दूसरे हिस्से में एक आदत जेब पर भारी पड़ेगी! उपाय आख़िर में।",
+   "hash": "1fb2e0c05bb4",
+   "sec": 6.29
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "महीने की शुरुआत में लाभ, और नए काम के मौके।",
+   "hash": "5a84dd34fb3b",
+   "sec": 3.39
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "बस संक्रांति के बाद बिना सोचे शॉपिंग मत कीजिए।",
+   "hash": "58cc461dc4c7",
+   "sec": 3.27
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: हर सैटरडे पीपल के नीचे सरसों के तेल का दीया।",
+   "hash": "361ccdbe4945",
+   "sec": 3.99
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "कुंभ वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "269fa0415136",
+   "sec": 5.0
+  }
+ ]
+}

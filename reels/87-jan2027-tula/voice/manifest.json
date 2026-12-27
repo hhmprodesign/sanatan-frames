@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "तुला राशि! जनवरी में किसी की मदद आपको महँगी पड़ सकती है! उपाय आख़िर में।",
+   "hash": "51ebe907e2c5",
+   "sec": 5.34
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "काम में मेहनत दिखेगी, और नए लोग काम आएँगे।",
+   "hash": "d12986fa863e",
+   "sec": 3.18
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "बस उधार या गारंटी देने से पहले अपना बजट देखिए।",
+   "hash": "457efab21d7c",
+   "sec": 4.04
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: हर फ्राइडे माँ लक्ष्मी को सफ़ेद फूल।",
+   "hash": "1def8418f2f7",
+   "sec": 3.13
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "तुला वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "978753bac890",
+   "sec": 4.55
+  }
+ ]
+}

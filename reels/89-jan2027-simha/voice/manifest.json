@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "सिंह राशि! जनवरी में आपका सबसे बड़ा दुश्मन है आपका ग़ुस्सा! उपाय आख़िर में।",
+   "hash": "2459794f9187",
+   "sec": 5.7
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "चौदह तारीख़ के बाद काम में बाज़ी पलट सकती है।",
+   "hash": "a2dbee006afb",
+   "sec": 3.36
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "बस ग़ुस्से में ना मैसेज भेजिए, ना गाड़ी चलाइए।",
+   "hash": "afa8133c2c3a",
+   "sec": 3.07
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: रोज़ सुबह सूर्य देव को जल।",
+   "hash": "a51e4a2a046c",
+   "sec": 2.67
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "सिंह वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "1937e94f1ce9",
+   "sec": 4.57
+  }
+ ]
+}

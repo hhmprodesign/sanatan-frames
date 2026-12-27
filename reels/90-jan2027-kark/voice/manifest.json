@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "कर्क राशि! जनवरी के आख़िर में क़िस्मत का दरवाज़ा खुलेगा! बस एक शक दूर रखिए। उपाय आख़िर में।",
+   "hash": "63e287c8a5ca",
+   "sec": 6.94
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "पच्चीस तारीख़ को गुरु आपकी राशि में। पैसे में सुधार और तरक्की के योग हैं।",
+   "hash": "d76c5466b8a0",
+   "sec": 5.2
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "जीवनसाथी पर शक नहीं, पहले पूरी बात सुनिए।",
+   "hash": "74b005770232",
+   "sec": 3.2
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: हर मंडे शिवजी को जल।",
+   "hash": "3059716e070f",
+   "sec": 2.4
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "कर्क वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "e8e347886c2d",
+   "sec": 4.85
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "वृश्चिक राशि! जनवरी में अटका हुआ काम चल पड़ेगा! बस एक लालच से बचिए। उपाय आख़िर में।",
+   "hash": "c6684ca6da07",
+   "sec": 6.98
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "शुक्र आपकी राशि में हैं, रिश्तों में भी मिठास आएगी।",
+   "hash": "c90db5f1660b",
+   "sec": 3.66
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "लालच है जल्दी पैसे का। सट्टे से दूर रहिए।",
+   "hash": "4dee4e093ed4",
+   "sec": 3.27
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: हर ट्यूज़डे हनुमान जी को लाल फूल।",
+   "hash": "9353f283773d",
+   "sec": 2.96
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "वृश्चिक वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "fd8d2dd4aca2",
+   "sec": 4.62
+  }
+ ]
+}

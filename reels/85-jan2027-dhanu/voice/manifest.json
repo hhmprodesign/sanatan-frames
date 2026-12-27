@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "धनु राशि! जनवरी में नए मौके आएँगे, पर पैसा टिकेगा नहीं! उपाय आख़िर में।",
+   "hash": "ec6d980690fa",
+   "sec": 5.41
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "कुछ नया सीखने और नए लोगों से जुड़ने का समय है।",
+   "hash": "01a200bd661f",
+   "sec": 3.46
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "बस घर और गाड़ी का हर ख़र्चा लिख के रखिए।",
+   "hash": "ebc3fa75e31a",
+   "sec": 2.98
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: हर थर्सडे विष्णु जी को पीले फूल।",
+   "hash": "1eb315209aeb",
+   "sec": 3.1
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "धनु वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "4b5d546f2e74",
+   "sec": 4.5
+  }
+ ]
+}

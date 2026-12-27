@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "वृषभ राशि! जनवरी में पैसा आएगा, पर एक जल्दबाज़ी भारी पड़ेगी! उपाय आख़िर में।",
+   "hash": "aac983a90439",
+   "sec": 6.04
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "शनि लाभ भाव में हैं। कमाई बनी रहेगी, मेहनत का फल मिलेगा।",
+   "hash": "031d5453ddd6",
+   "sec": 4.67
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "बस घर, ज़मीन या गाड़ी जल्दी में मत ख़रीदिए।",
+   "hash": "5d5589ba7f1e",
+   "sec": 3.03
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: हर फ्राइडे माँ लक्ष्मी को सफ़ेद मिठाई।",
+   "hash": "1b56b73d1c23",
+   "sec": 3.32
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "वृषभ वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "f7ae4d0a9b56",
+   "sec": 4.76
+  }
+ ]
+}

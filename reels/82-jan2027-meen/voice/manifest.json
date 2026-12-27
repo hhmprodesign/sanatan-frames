@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "मीन राशि! जनवरी में कमाई भी बढ़ेगी, और एक चीज़ चुपके से! उपाय आख़िर में।",
+   "hash": "69a6f778dc06",
+   "sec": 5.97
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "मकर संक्रांति के बाद आमदनी के नए रास्ते खुलेंगे।",
+   "hash": "332e438c2284",
+   "sec": 3.58
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "वो चीज़ है ख़र्चा! आख़िरी हफ़्ते में हाथ रोक के चलिए।",
+   "hash": "6131ad6ab865",
+   "sec": 4.2
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: हर थर्सडे मंदिर में चने की दाल का दान।",
+   "hash": "25973b908239",
+   "sec": 3.41
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मीन वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "4e624a05d002",
+   "sec": 4.38
+  }
+ ]
+}

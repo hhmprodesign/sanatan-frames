@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "कन्या राशि! जनवरी की पच्चीस तारीख़ नोट कर लीजिए! उपाय आख़िर में।",
+   "hash": "ab8a432be860",
+   "sec": 4.88
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "उस दिन गुरु लाभ भाव में आएँगे। आमदनी और दोस्तों का साथ, दोनों बढ़ेंगे।",
+   "hash": "d116e40369bf",
+   "sec": 5.92
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "तब तक ख़र्च सँभालिए, और नींद पूरी लीजिए।",
+   "hash": "a66cc0def9cc",
+   "sec": 3.07
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: हर वेडनेसडे गणेश जी की पूजा, और गाय को हरी घास।",
+   "hash": "6000efef5d9e",
+   "sec": 4.64
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "कन्या वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "af5ba3bc9d97",
+   "sec": 4.68
+  }
+ ]
+}

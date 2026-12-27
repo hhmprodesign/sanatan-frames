@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "मेष राशि! जनवरी में तरक्की का मौका है, बस एक बहस मत कीजिए! उपाय आख़िर में।",
+   "hash": "82621b45c77f",
+   "sec": 6.41
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "चौदह तारीख़ के बाद काम में पहचान और नई ज़िम्मेदारी।",
+   "hash": "9244bace9f5f",
+   "sec": 3.9
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "बॉस से बहस नहीं, काम से जवाब दीजिए।",
+   "hash": "73092504475f",
+   "sec": 2.82
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: हर ट्यूज़डे हनुमान चालीसा।",
+   "hash": "3373b2683dcb",
+   "sec": 2.75
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मेष वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "af02698cef86",
+   "sec": 4.76
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "मकर राशि! जनवरी में सबकी नज़र आप पर होगी! बस एक ग़लती मत कीजिए। उपाय आख़िर में।",
+   "hash": "859430928ddd",
+   "sec": 6.44
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "चौदह तारीख़ को सूर्य आपकी राशि में। नई ज़िम्मेदारी और नया काम मिलेगा।",
+   "hash": "c97dd5030105",
+   "sec": 5.19
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "बस सीनियर्स से अकड़ में बात मत कीजिए।",
+   "hash": "db96e44eea25",
+   "sec": 2.58
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "उपाय: मकर संक्रांति पर तिल और खिचड़ी का दान।",
+   "hash": "7de5b18cb910",
+   "sec": 3.47
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मकर वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "f4acee756c7d",
+   "sec": 5.22
+  }
+ ]
+}
