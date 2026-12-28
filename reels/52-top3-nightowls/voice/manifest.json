@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "टॉप थ्री राशि, जिनकी नींद रात को नहीं, सुबह चार बजे आती है!",
+   "hash": "2c9e3a19b3a9",
+   "sec": 4.12
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "नंबर थ्री, मिथुन! बस एक रील और... और सुबह हो गई!",
+   "hash": "20f2d124cf3e",
+   "sec": 3.95
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "नंबर टू, वृश्चिक! रात के सन्नाटे में ही इनका दिमाग़ सबसे तेज़ चलता है।",
+   "hash": "4d1d43700db5",
+   "sec": 5.53
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "और नंबर वन, कुंभ! दिन में सो जाएँगे, और रात को दुनिया बदलने के प्लान बनाएँगे!",
+   "hash": "9aad4869a1ab",
+   "sec": 5.47
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "अपने उस नाइट आउल दोस्त को टैग करो! डेली राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "2b39936dd55d",
+   "sec": 5.28
+  }
+ ]
+}
