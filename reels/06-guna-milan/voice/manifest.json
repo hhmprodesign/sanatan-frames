@@ -1,0 +1,36 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in a soft, sweet and devotional tone at a slow, gentle pace. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "शादी की बात चल रही है?",
+   "hash": "b23289dc01d8",
+   "sec": 2.03
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "लड़के और लड़की की जन्म जानकारी डालिए।",
+   "hash": "3aa5278154bd",
+   "sec": 3.07
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "छत्तीस में से कितने गुण मिले, एक नज़र में देखिए।",
+   "hash": "e7cfc2c1330f",
+   "sec": 3.87
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "मंत्राज़ ऐप आज ही गूगल प्ले स्टोर से डाउनलोड कीजिए।",
+   "hash": "85a378fe1120",
+   "sec": 4.4
+  }
+ ]
+}

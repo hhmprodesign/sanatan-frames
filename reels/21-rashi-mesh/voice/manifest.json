@@ -1,0 +1,71 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "तुम्हारी राशि मेष है, या एरीज़? तो तुमसे तेज़ कोई नहीं!",
+   "hash": "1fd8eaf51772",
+   "sec": 4.75
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "मेष राशि, स्वामी मंगल। अंदर आग है, और जोश कभी कम नहीं होता।",
+   "hash": "685ca8c65710",
+   "sec": 5.62
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "हर काम में सबसे आगे, शुरुआत हमेशा तुम ही करते हो।",
+   "hash": "eab34bab210c",
+   "sec": 3.56
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "इंतज़ार? बिल्कुल नहीं! सब कुछ अभी के अभी चाहिए।",
+   "hash": "1ff57352d437",
+   "sec": 3.6
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "ग़ुस्सा जल्दी आता है, पर उतनी ही जल्दी चला भी जाता है।",
+   "hash": "4b21bf41a4c7",
+   "sec": 3.68
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "सबसे अच्छी जोड़ी सिंह और धनु राशि के साथ।",
+   "hash": "ed942c23b1c0",
+   "sec": 2.94
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "उस दोस्त को भेजो जो बिल्कुल ऐसा है।",
+   "hash": "26d5db07afdd",
+   "sec": 2.5
+  },
+  {
+   "i": 8,
+   "file": "08.wav",
+   "text": "रोज़ का राशिफल पढ़ो मंत्राज़ ऐप में, और एक टैप में स्टेटस पे शेयर करो।",
+   "hash": "84a5acd8a6fa",
+   "sec": 5.24
+  },
+  {
+   "i": 9,
+   "file": "09.wav",
+   "text": "तुम्हारी राशि मेष है, या एरीस? तो तुमसे तेज़ कोई नहीं!",
+   "hash": "803f7217333d",
+   "sec": 4.21
+  }
+ ]
+}

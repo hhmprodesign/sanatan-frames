@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in a soft, sweet and devotional tone at a slow, gentle pace. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "आज का दिन कैसा रहेगा?",
+   "hash": "eb5d9e262c8c",
+   "sec": 1.9
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "अपनी राशि चुनिए और पढ़िए आज का राशिफल।",
+   "hash": "bb586fdbe71f",
+   "sec": 3.54
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "साथ में आपकी राशि के लिए आज का मंत्र भी।",
+   "hash": "41e0626af46d",
+   "sec": 3.4
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "हर सुबह सात बजे राशिफल सीधे आपके फ़ोन पर।",
+   "hash": "4b422ceb56bc",
+   "sec": 3.9
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मंत्राज़ ऐप आज ही गूगल प्ले स्टोर से डाउनलोड कीजिए।",
+   "hash": "85a378fe1120",
+   "sec": 4.4
+  }
+ ]
+}

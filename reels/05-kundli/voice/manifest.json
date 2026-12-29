@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in a soft, sweet and devotional tone at a slow, gentle pace. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "अपनी कुंडली देखनी है?",
+   "hash": "3f1844441161",
+   "sec": 1.97
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "जन्म की तारीख, समय और जगह डालिए।",
+   "hash": "325edfc4a73c",
+   "sec": 3.07
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "लग्न कुंडली, ग्रह, दशा और दोष, सब हिंदी में, तुरंत।",
+   "hash": "478747970a12",
+   "sec": 4.7
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "और यह बिना इंटरनेट के भी चलती है।",
+   "hash": "de9e554002ef",
+   "sec": 2.8
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मंत्राज़ ऐप आज ही गूगल प्ले स्टोर से डाउनलोड कीजिए।",
+   "hash": "85a378fe1120",
+   "sec": 4.4
+  }
+ ]
+}

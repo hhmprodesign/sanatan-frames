@@ -1,0 +1,50 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "टॉप थ्री राशि, जो सीन करके रिप्लाई करना भूल जाती हैं! कहीं तुम्हारा बेस्टी तो नहीं?",
+   "hash": "aa0db38e7c93",
+   "sec": 5.75
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "नंबर थ्री, धनु! मैसेज पढ़ लिया, फिर घूमने निकल गए। रिप्लाई? अगले हफ़्ते!",
+   "hash": "1bc23e4603eb",
+   "sec": 5.48
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "नंबर टू, मिथुन! रिप्लाई दिमाग़ में टाइप कर लिया, बस सेंड करना भूल गए!",
+   "hash": "e40e1ba15f3b",
+   "sec": 5.25
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "और नंबर वन, कुंभ! सीन किया, फ़ोन रखा, और तीन दिन बाद... अरे, अभी देखा!",
+   "hash": "ce956f8d8733",
+   "sec": 6.13
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "अपने उस सीन-ज़ोन वाले दोस्त को टैग करो! डेली राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "247cbdb46d27",
+   "sec": 5.97
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "तुम्हारा मैसेज भी सीन पे अटका है? टॉप थ्री राशि, जो रिप्लाई करना भूल जाती हैं!",
+   "hash": "31cf43758704",
+   "sec": 6.39
+  }
+ ]
+}

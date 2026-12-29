@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in a soft, sweet and devotional tone at a slow, gentle pace. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "माला पास नहीं है? कोई बात नहीं।",
+   "hash": "6f1c1127ab23",
+   "sec": 2.84
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "स्क्रीन पर कहीं भी टैप कीजिए और जाप गिनिए।",
+   "hash": "d3c05515ec39",
+   "sec": 3.76
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "एक सौ आठ का लक्ष्य, आज कितनी माला हुईं, सब दिखेगा।",
+   "hash": "bebcf3cf6c27",
+   "sec": 4.66
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "रोज़ जाप कीजिए, ऐप आपको याद भी दिलाएगा।",
+   "hash": "c9954e5047cb",
+   "sec": 3.33
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "मंत्राज़ ऐप आज ही गूगल प्ले स्टोर से डाउनलोड कीजिए।",
+   "hash": "85a378fe1120",
+   "sec": 4.4
+  }
+ ]
+}

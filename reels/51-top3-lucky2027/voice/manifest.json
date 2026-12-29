@@ -1,0 +1,43 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "पैसा, तरक्की और खुशियाँ: दो हज़ार सत्ताईस में ये तीन राशियाँ सबसे आगे रहेंगी!",
+   "hash": "f0a36aa2def5",
+   "sec": 6.1
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "नंबर थ्री, वृश्चिक! गुरु भाग्य भाव में, तो किस्मत पूरा साथ देगी।",
+   "hash": "244cfc25e326",
+   "sec": 4.76
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "नंबर टू, तुला! करियर का सुनहरा साल, और जुलाई से कमाई भी बढ़ेगी।",
+   "hash": "80cf8abfb71a",
+   "sec": 5.0
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "और नंबर वन, कर्क! जनवरी से जून गुरु आपकी ही राशि में उच्च के, और फिर धन का भंडार! बड़ी खुशियाँ आने वाली हैं।",
+   "hash": "2a59c7af732d",
+   "sec": 8.35
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "अपने कर्क, तुला और वृश्चिक वाले अपनों को टैग कीजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "0b65d1258e6d",
+   "sec": 6.55
+  }
+ ]
+}

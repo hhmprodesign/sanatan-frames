@@ -1,0 +1,57 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "घर के दरवाज़े पर ये चीज़ें रखी हैं? आज ही हटाओ!",
+   "hash": "168a830bd0b7",
+   "sec": 3.56
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "मेन दरवाज़ा घर का मुख है। यहीं से ख़ुशियाँ अंदर आती हैं।",
+   "hash": "39315d9bfc1f",
+   "sec": 4.34
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "दरवाज़े के सामने कूड़ादान, जूतों का ढेर, या टूटी-फूटी चीज़ें।",
+   "hash": "544eb1bfbf7c",
+   "sec": 4.46
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "दरवाज़ा खुलते वक़्त चीं-चीं करे? उसके कब्ज़े में थोड़ा तेल डाल दो।",
+   "hash": "ad0c9a0c393f",
+   "sec": 4.88
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "आम या अशोक के पत्तों का तोरण लगाओ, और हल्दी-कुमकुम से स्वस्तिक बनाओ।",
+   "hash": "286d121e1ce5",
+   "sec": 4.83
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "उपाय: शाम को दरवाज़े पर रोशनी रखो। एक दीया हो तो और भी अच्छा।",
+   "hash": "0dc99140f924",
+   "sec": 5.62
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "ऐसे और वास्तु टिप्स के लिए फ़ॉलो करो, और रोज़ की पूजा, आरती और जाप के लिए मंत्राज़ ऐप!",
+   "hash": "7b2c9cd66327",
+   "sec": 5.86
+  }
+ ]
+}
