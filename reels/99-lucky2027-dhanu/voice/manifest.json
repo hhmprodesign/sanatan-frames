@@ -1,0 +1,57 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "धनु राशि! दो हज़ार सत्ताईस के ये तीन महीने आपके हैं! एक महीने में प्रमोशन के योग!",
+   "hash": "05d37be4b56d",
+   "sec": 6.48
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "नंबर तीन, अक्टूबर! शुक्र लाभ भाव में। कमाई और नए रिश्ते, दोनों।",
+   "hash": "cb5c902b2383",
+   "sec": 5.24
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "नंबर दो, जुलाई! गुरु भाग्य भाव में। क़िस्मत का साथ, और यात्रा के योग।",
+   "hash": "36b1b494f126",
+   "sec": 5.65
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "और नंबर एक, दिसंबर! गुरु कर्म भाव में। प्रमोशन या नई ज़िम्मेदारी के योग।",
+   "hash": "b799c51bd300",
+   "sec": 6.1
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "बस मार्च में पैसा और यात्रा, दोनों सँभल के। मंगल आठवें भाव में होंगे।",
+   "hash": "4323eb5f7db4",
+   "sec": 5.58
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "आपका शुभ दिन थर्सडे, और शुभ रंग पीला।",
+   "hash": "86bfdc5b3644",
+   "sec": 2.91
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "धनु वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "4b5d546f2e74",
+   "sec": 4.5
+  }
+ ]
+}

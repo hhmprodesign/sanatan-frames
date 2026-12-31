@@ -1,0 +1,57 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "मिथुन राशि! दो हज़ार सत्ताईस के ये तीन महीने आपके हैं! एक महीने में पैसा भी, नाम भी!",
+   "hash": "0e4173dae92a",
+   "sec": 7.07
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "नंबर तीन, अप्रैल! चौदह तारीख़ से सूर्य लाभ भाव में उच्च के। कमाई बढ़ेगी।",
+   "hash": "e5f27b753acb",
+   "sec": 6.54
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "नंबर दो, अक्टूबर! बीस तारीख़ तक शनि लाभ भाव में। मेहनत का फल मिलेगा।",
+   "hash": "66843f31364f",
+   "sec": 5.51
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "और नंबर एक, मई! गुरु धन भाव में उच्च के। पैसा और नाम, दोनों बढ़ेंगे।",
+   "hash": "f6816fc4cad1",
+   "sec": 5.61
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "बस अगस्त में किसी को उधार मत दीजिए। दो तारीख़ को सूर्य ग्रहण है।",
+   "hash": "4c0aa4de03ee",
+   "sec": 5.12
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "आपका शुभ दिन वेडनेसडे, और शुभ रंग हरा।",
+   "hash": "0e07c651e13d",
+   "sec": 3.01
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "मिथुन वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "ee6e39740d53",
+   "sec": 5.05
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "वृश्चिक राशि! दो हज़ार सत्ताईस के ये तीन महीने आपके हैं! साल का अंत सबसे शानदार!",
+   "hash": "e1e03668f0dc",
+   "sec": 6.43
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "नंबर तीन, जुलाई! गुरु कर्म भाव में, मंगल लाभ भाव में। तरक्की और कमाई, दोनों।",
+   "hash": "ebe2098ec58f",
+   "sec": 6.49
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "नंबर दो, दिसंबर! गुरु लाभ भाव में। कमाई बढ़ेगी, बस घर में बहस नहीं।",
+   "hash": "87a746298d61",
+   "sec": 5.64
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "और नंबर एक, नवंबर! सत्रह तारीख़ से सूर्य आपकी राशि में। नाम भी, प्यार भी।",
+   "hash": "1b8d069ac655",
+   "sec": 6.14
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "बस मार्च में ग़ुस्से में कोई बड़ा फ़ैसला मत लीजिए। मंगल कमज़ोर रहेंगे।",
+   "hash": "cd32d7923c4f",
+   "sec": 4.99
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "आपका शुभ दिन ट्यूज़डे, और शुभ रंग लाल।",
+   "hash": "6765718e6cdc",
+   "sec": 3.29
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "वृश्चिक वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "fd8d2dd4aca2",
+   "sec": 4.62
+  }
+ ]
+}

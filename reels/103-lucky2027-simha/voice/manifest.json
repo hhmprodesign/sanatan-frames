@@ -1,0 +1,57 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "सिंह राशि! दो हज़ार सत्ताईस के ये तीन महीने आपके हैं! एक महीने में नाम और सम्मान!",
+   "hash": "d2d624c6f591",
+   "sec": 6.54
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "नंबर तीन, सितंबर! शनि भाग्य भाव में। सीनियर्स और बड़ों का साथ मिलेगा।",
+   "hash": "f6567d178858",
+   "sec": 5.45
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "नंबर दो, नवंबर! छब्बीस तारीख़ को गुरु धन भाव में। पैसा मज़बूत होगा।",
+   "hash": "895051de6451",
+   "sec": 4.46
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "और नंबर एक, जुलाई! गुरु आपकी राशि में। नाम, सम्मान और तरक्की, तीनों।",
+   "hash": "e6d9d5aceb4b",
+   "sec": 5.64
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "बस अगस्त में आराम ज़्यादा, ग़ुस्सा कम। दो तारीख़ को सूर्य ग्रहण है।",
+   "hash": "daaaf052b5d3",
+   "sec": 4.68
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "आपका शुभ दिन संडे, और शुभ रंग सुनहरा।",
+   "hash": "08223ed9780b",
+   "sec": 3.04
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "सिंह वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "1937e94f1ce9",
+   "sec": 4.57
+  }
+ ]
+}

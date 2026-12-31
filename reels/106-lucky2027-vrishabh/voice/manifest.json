@@ -1,0 +1,57 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "वृषभ राशि! दो हज़ार सत्ताईस के ये तीन महीने आपके हैं! एक महीना प्रमोशन माँगने का है!",
+   "hash": "228787f8dc60",
+   "sec": 6.87
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "नंबर तीन, अप्रैल! पंद्रह तारीख़ से शुक्र लाभ भाव में उच्च के। कमाई के नए रास्ते।",
+   "hash": "09a54b40c59b",
+   "sec": 7.0
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "नंबर दो, दिसंबर! गुरु पाँचवें भाव में। प्यार में ख़ुशख़बरी के योग।",
+   "hash": "60ee6295839e",
+   "sec": 5.35
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "और नंबर एक, मई! शनि लाभ भाव में। प्रमोशन की बात इसी महीने कीजिए।",
+   "hash": "7fd517beb478",
+   "sec": 5.48
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "बस अगस्त में पैसे का बड़ा रिस्क मत लीजिए। दो तारीख़ को सूर्य ग्रहण है।",
+   "hash": "1d59ce97c524",
+   "sec": 6.11
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "आपका शुभ दिन फ्राइडे, और शुभ रंग सफ़ेद।",
+   "hash": "1eafa8450c1b",
+   "sec": 3.03
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "वृषभ वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "f7ae4d0a9b56",
+   "sec": 4.76
+  }
+ ]
+}

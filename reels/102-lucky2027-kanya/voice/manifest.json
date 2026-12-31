@@ -1,0 +1,57 @@
+{
+ "engine": "indic-parler-tts",
+ "speaker": "Rani speaks in an excited, cheerful and energetic tone at a lively pace, full of warmth and enthusiasm. The recording is very clear and close-up, with no background noise.",
+ "seed": 7,
+ "sr": 44100,
+ "lines": [
+  {
+   "i": 1,
+   "file": "01.wav",
+   "text": "कन्या राशि! दो हज़ार सत्ताईस के ये तीन महीने आपके हैं! एक महीने में पैसा भी, प्यार भी!",
+   "hash": "b71e418f3c82",
+   "sec": 6.65
+  },
+  {
+   "i": 2,
+   "file": "02.wav",
+   "text": "नंबर तीन, नवंबर! छब्बीस तारीख़ को गुरु आपकी राशि में। नाम और नई शुरुआत।",
+   "hash": "6446446ab59c",
+   "sec": 5.06
+  },
+  {
+   "i": 3,
+   "file": "03.wav",
+   "text": "नंबर दो, अप्रैल! तेरह तारीख़ से गुरु सीधी चाल चलेंगे। रुका हुआ लाभ मिलेगा।",
+   "hash": "24f8d6a1abb1",
+   "sec": 6.22
+  },
+  {
+   "i": 4,
+   "file": "04.wav",
+   "text": "और नंबर एक, मई! गुरु लाभ भाव में, और दस तारीख़ तक शुक्र उच्च के। पैसा भी, प्यार भी।",
+   "hash": "66c87b269dd0",
+   "sec": 6.1
+  },
+  {
+   "i": 5,
+   "file": "05.wav",
+   "text": "बस अगस्त में बड़ा पैसा मत लगाइए। दो तारीख़ को सूर्य ग्रहण है।",
+   "hash": "d5c9e544cf8c",
+   "sec": 4.63
+  },
+  {
+   "i": 6,
+   "file": "06.wav",
+   "text": "आपका शुभ दिन वेडनेसडे, और शुभ रंग हरा।",
+   "hash": "0e07c651e13d",
+   "sec": 3.01
+  },
+  {
+   "i": 7,
+   "file": "07.wav",
+   "text": "कन्या वाले अपनों को भेजिए! रोज़ का राशिफल, मंत्राज़ ऐप पे।",
+   "hash": "af5ba3bc9d97",
+   "sec": 4.68
+  }
+ ]
+}
